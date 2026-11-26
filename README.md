@@ -88,8 +88,8 @@ From analyzing 810 validated transactions across 5 geographic regions and 3 majo
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/moryesoham4-SR/real-world-data-analysis.git
-cd real-world-data-analysis
+git clone https://github.com/moryesoham4-SR/Real-World-E-Commerce-Data-Analysis-Exploration-application.git
+cd Real-World-E-Commerce-Data-Analysis-Exploration-application
 ```
 
 ### 2. Set Up a Virtual Environment (Recommended)
@@ -133,7 +133,7 @@ Or upload `notebooks/real_world_data_analysis.ipynb` and `data/ecommerce_custome
 • Analyzed key variable relationships: quantified the inverse correlation between Discount Rate and Profit Margin (r = -0.82) and identified delivery speed thresholds directly influencing Customer Ratings.
 • Built publication-grade Matplotlib visualizations: category sales vs profit, regression elasticity curves, monthly trends, and an executive 4-panel dashboard.
 
-🔗 GitHub Repository: https://github.com/moryesoham4-SR/real-world-data-analysis
+🔗 GitHub Repository: https://github.com/moryesoham4-SR/Real-World-E-Commerce-Data-Analysis-Exploration-application
 
 #Python #Pandas #NumPy #Matplotlib #DataScience #DataAnalytics #EDA #BusinessIntelligence #OpenSource
 ```
