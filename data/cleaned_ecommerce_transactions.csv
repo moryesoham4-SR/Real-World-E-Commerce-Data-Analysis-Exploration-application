@@ -1,0 +1,811 @@
+Transaction_ID,Order_Date,Customer_ID,Customer_Segment,Region,Product_Category,Sub_Category,Sales_Amount,Quantity,Discount_Rate,Profit,Shipping_Cost,Delivery_Time_Days,Customer_Rating,Order_Year,Year_Month,Quarter,Profit_Margin_Pct,Is_Profitable
+TXN-10001,2023-04-13,CUST-192,Consumer,Asia Pacific,Furniture,Desks,483.35,3,0.05,36.61,37.35,4.0,4.0,2023,2023-04,2023Q2,7.57,Profitable
+TXN-10002,2024-02-18,CUST-137,Consumer,Middle East,Furniture,Desks,1411.49,4,0.0,242.81,71.96,3.0,3.9,2024,2024-02,2024Q1,17.2,Profitable
+TXN-10003,2024-11-30,CUST-114,Consumer,Asia Pacific,Technology,Accessories,1182.39,1,0.0,263.02,53.6,5.0,3.4,2024,2024-11,2024Q4,22.24,Profitable
+TXN-10004,2024-07-18,CUST-229,Corporate,Europe,Technology,Laptops,3074.56,3,0.2,268.63,133.16,5.0,4.8,2024,2024-07,2024Q3,8.74,Profitable
+TXN-10005,2024-01-25,CUST-153,Corporate,North America,Office Supplies,Paper,892.09,10,0.2,15.1,42.45,5.0,3.2,2024,2024-01,2024Q1,1.69,Profitable
+TXN-10006,2023-12-04,CUST-210,Home Office,Europe,Technology,Monitors,2199.0,5,0.15,45.82,55.73,6.0,4.4,2023,2023-12,2023Q4,2.08,Profitable
+TXN-10007,2024-11-05,CUST-132,Corporate,Middle East,Furniture,Tables,2115.26,4,0.0,361.95,96.11,4.0,4.5,2024,2024-11,2024Q4,17.11,Profitable
+TXN-10008,2024-06-30,CUST-200,Home Office,Latin America,Office Supplies,Binders,995.47,7,0.0,286.51,59.03,4.0,3.3,2024,2024-06,2024Q2,28.78,Profitable
+TXN-10009,2024-11-21,CUST-162,Home Office,Europe,Furniture,Tables,3863.54,7,0.1,-42.23,178.4,5.0,5.0,2024,2024-11,2024Q4,-1.09,Loss-Making
+TXN-10010,2024-07-31,CUST-144,Consumer,North America,Furniture,Tables,1062.1,6,0.2,-19.98,53.97,4.0,3.3,2024,2024-07,2024Q3,-1.88,Loss-Making
+TXN-10011,2023-07-09,CUST-228,Consumer,Europe,Office Supplies,Storage,391.73,6,0.05,34.95,23.07,4.0,4.3,2023,2023-07,2023Q3,8.92,Profitable
+TXN-10012,2024-01-09,CUST-195,Corporate,Europe,Technology,Smartphones,2321.14,2,0.1,352.11,100.81,4.0,4.2,2024,2024-01,2024Q1,15.17,Profitable
+TXN-10013,2023-08-13,CUST-228,Consumer,North America,Furniture,Tables,2572.53,7,0.05,54.62,122.47,6.0,4.8,2023,2023-08,2023Q3,2.12,Profitable
+TXN-10014,2023-07-17,CUST-238,Home Office,Asia Pacific,Technology,Accessories,1729.22,5,0.15,51.72,55.73,6.0,3.1,2023,2023-07,2023Q3,2.99,Profitable
+TXN-10015,2024-05-25,CUST-246,Consumer,North America,Office Supplies,Appliances,157.62,2,0.15,15.52,15.49,6.0,5.0,2024,2024-05,2024Q2,9.85,Profitable
+TXN-10016,2023-09-20,CUST-243,Home Office,Europe,Furniture,Desks,3588.31,6,0.2,-144.18,166.54,2.0,4.9,2023,2023-09,2023Q3,-4.02,Loss-Making
+TXN-10017,2023-04-09,CUST-246,Corporate,Latin America,Office Supplies,Appliances,645.93,4,0.0,151.57,30.94,3.0,4.1,2023,2023-04,2023Q2,23.47,Profitable
+TXN-10018,2023-06-12,CUST-167,Consumer,North America,Office Supplies,Appliances,413.36,3,0.1,16.19,32.9,5.0,3.4,2023,2023-06,2023Q2,3.92,Profitable
+TXN-10019,2024-01-10,CUST-121,Consumer,Middle East,Furniture,Desks,1653.51,3,0.15,226.07,80.99,5.0,4.3,2024,2024-01,2024Q1,13.67,Profitable
+TXN-10020,2024-10-20,CUST-103,Consumer,Asia Pacific,Technology,Monitors,3217.21,5,0.2,-9.19,148.64,4.0,4.2,2024,2024-10,2024Q4,-0.29,Loss-Making
+TXN-10021,2023-10-29,CUST-194,Home Office,Latin America,Technology,Laptops,350.46,1,0.0,101.88,37.74,2.0,4.5,2023,2023-10,2023Q4,29.07,Profitable
+TXN-10022,2024-09-17,CUST-131,Corporate,Europe,Technology,Smartphones,1071.24,1,0.15,201.55,50.58,5.0,5.0,2024,2024-09,2024Q3,18.81,Profitable
+TXN-10023,2024-11-12,CUST-125,Home Office,Latin America,Office Supplies,Paper,63.42,4,0.15,6.76,23.45,6.0,3.6,2024,2024-11,2024Q4,10.66,Profitable
+TXN-10024,2023-04-02,CUST-197,Consumer,Europe,Technology,Laptops,1563.97,5,0.05,215.75,84.77,5.0,2.6,2023,2023-04,2023Q2,13.8,Profitable
+TXN-10025,2024-09-04,CUST-107,Corporate,North America,Furniture,Tables,2071.41,4,0.05,169.29,90.51,5.0,3.8,2024,2024-09,2024Q3,8.17,Profitable
+TXN-10026,2024-08-26,CUST-157,Consumer,North America,Office Supplies,Binders,1028.06,12,0.05,139.5,49.59,4.0,3.5,2024,2024-08,2024Q3,13.57,Profitable
+TXN-10027,2024-09-29,CUST-217,Corporate,Asia Pacific,Technology,Monitors,3462.66,5,0.1,290.97,150.63,4.0,3.8,2024,2024-09,2024Q3,8.4,Profitable
+TXN-10028,2023-08-06,CUST-184,Consumer,North America,Furniture,Bookcases,629.94,6,0.1,96.76,31.1,7.0,2.7,2023,2023-08,2023Q3,15.36,Profitable
+TXN-10029,2024-03-17,CUST-195,Home Office,Asia Pacific,Technology,Monitors,2282.17,2,0.0,712.85,107.8,5.0,5.0,2024,2024-03,2024Q1,31.24,Profitable
+TXN-10030,2024-11-21,CUST-200,Corporate,Latin America,Furniture,Bookcases,909.06,5,0.0,107.37,48.91,5.0,3.6,2024,2024-11,2024Q4,11.81,Profitable
+TXN-10031,2023-03-31,CUST-107,Consumer,Asia Pacific,Technology,Accessories,1783.79,4,0.1,332.63,77.14,4.0,4.2,2023,2023-03,2023Q1,18.65,Profitable
+TXN-10032,2024-11-06,CUST-237,Consumer,Europe,Furniture,Bookcases,589.12,2,0.0,103.72,40.18,5.0,4.6,2024,2024-11,2024Q4,17.61,Profitable
+TXN-10033,2024-01-04,CUST-112,Corporate,North America,Technology,Laptops,680.51,1,0.0,182.4,32.44,6.0,4.0,2024,2024-01,2024Q1,26.8,Profitable
+TXN-10034,2024-01-19,CUST-151,Corporate,Asia Pacific,Furniture,Bookcases,1573.08,4,0.1,84.15,82.97,5.0,4.2,2024,2024-01,2024Q1,5.35,Profitable
+TXN-10035,2023-04-19,CUST-141,Home Office,Middle East,Technology,Accessories,3246.27,3,0.1,534.02,151.62,5.0,2.9,2023,2023-04,2023Q2,16.45,Profitable
+TXN-10036,2024-01-28,CUST-126,Corporate,North America,Technology,Accessories,3801.85,5,0.05,763.51,173.33,3.0,5.0,2024,2024-01,2024Q1,20.08,Profitable
+TXN-10037,2024-02-19,CUST-118,Corporate,Europe,Furniture,Desks,1510.39,6,0.05,179.85,66.54,4.0,4.8,2024,2024-02,2024Q1,11.91,Profitable
+TXN-10038,2023-12-14,CUST-212,Consumer,Europe,Furniture,Desks,431.6,5,0.0,94.32,40.09,5.0,3.9,2023,2023-12,2023Q4,21.85,Profitable
+TXN-10039,2023-08-17,CUST-246,Home Office,Europe,Furniture,Desks,233.14,1,0.1,24.16,15.23,5.0,3.8,2023,2023-08,2023Q3,10.36,Profitable
+TXN-10040,2024-10-29,CUST-216,Consumer,North America,Furniture,Desks,797.14,4,0.0,182.4,56.37,1.0,4.4,2024,2024-10,2024Q4,22.88,Profitable
+TXN-10041,2024-04-05,CUST-240,Home Office,Latin America,Office Supplies,Appliances,998.03,9,0.05,218.54,64.67,4.0,3.9,2024,2024-04,2024Q2,21.9,Profitable
+TXN-10042,2023-03-04,CUST-185,Home Office,Europe,Technology,Laptops,585.56,1,0.0,131.83,29.93,5.0,5.0,2023,2023-03,2023Q1,22.51,Profitable
+TXN-10043,2024-10-06,CUST-201,Consumer,Europe,Office Supplies,Paper,155.19,1,0.0,29.05,16.7,3.0,4.2,2024,2024-10,2024Q4,18.72,Profitable
+TXN-10044,2024-05-02,CUST-131,Consumer,North America,Technology,Smartphones,2088.97,3,0.05,432.64,105.6,9.0,4.8,2024,2024-05,2024Q2,20.71,Profitable
+TXN-10045,2024-02-05,CUST-211,Consumer,Europe,Office Supplies,Paper,393.52,3,0.2,-3.87,55.73,5.0,4.4,2024,2024-02,2024Q1,-0.98,Loss-Making
+TXN-10046,2024-03-10,CUST-151,Consumer,Europe,Office Supplies,Paper,352.93,3,0.1,71.51,35.05,7.0,3.6,2024,2024-03,2024Q1,20.26,Profitable
+TXN-10047,2024-05-22,CUST-183,Consumer,Middle East,Furniture,Chairs,566.24,3,0.0,112.3,31.29,3.0,4.5,2024,2024-05,2024Q2,19.83,Profitable
+TXN-10048,2023-07-14,CUST-192,Home Office,Asia Pacific,Technology,Laptops,1309.53,4,0.0,347.63,58.02,8.0,3.9,2023,2023-07,2023Q3,26.55,Profitable
+TXN-10049,2024-06-07,CUST-189,Home Office,North America,Technology,Accessories,191.28,1,0.05,43.25,15.79,8.0,3.8,2024,2024-06,2024Q2,22.61,Profitable
+TXN-10050,2023-10-30,CUST-226,Home Office,North America,Office Supplies,Paper,1187.14,13,0.0,263.29,55.44,5.0,3.3,2023,2023-10,2023Q4,22.18,Profitable
+TXN-10051,2023-12-29,CUST-117,Consumer,Europe,Technology,Laptops,3697.1,4,0.0,839.01,159.43,3.0,5.0,2023,2023-12,2023Q4,22.69,Profitable
+TXN-10052,2023-03-08,CUST-208,Consumer,Europe,Office Supplies,Binders,138.0,1,0.1,19.88,18.1,6.0,3.6,2023,2023-03,2023Q1,14.41,Profitable
+TXN-10053,2023-11-16,CUST-158,Home Office,Asia Pacific,Technology,Smartphones,1546.4,4,0.15,168.09,85.2,5.0,5.0,2023,2023-11,2023Q4,10.87,Profitable
+TXN-10054,2024-07-27,CUST-178,Corporate,Europe,Office Supplies,Storage,275.17,6,0.1,26.49,20.0,5.0,5.0,2024,2024-07,2024Q3,9.63,Profitable
+TXN-10055,2023-01-01,CUST-189,Corporate,North America,Furniture,Bookcases,990.58,3,0.1,22.39,55.73,1.0,3.2,2023,2023-01,2023Q1,2.26,Profitable
+TXN-10056,2023-06-17,CUST-229,Consumer,North America,Technology,Laptops,2326.26,3,0.0,678.07,116.64,5.0,3.4,2023,2023-06,2023Q2,29.15,Profitable
+TXN-10057,2023-05-17,CUST-175,Consumer,Middle East,Office Supplies,Appliances,1231.21,8,0.15,96.21,70.75,6.0,3.4,2023,2023-05,2023Q2,7.81,Profitable
+TXN-10058,2023-03-19,CUST-161,Consumer,Latin America,Furniture,Tables,1890.08,6,0.2,-177.74,93.09,1.0,5.0,2023,2023-03,2023Q1,-9.4,Loss-Making
+TXN-10059,2024-10-26,CUST-244,Home Office,Europe,Furniture,Tables,1393.65,7,0.0,262.37,67.44,6.0,4.0,2024,2024-10,2024Q4,18.83,Profitable
+TXN-10060,2024-10-30,CUST-132,Corporate,Latin America,Office Supplies,Paper,1808.9,13,0.0,360.4,92.23,5.0,3.5,2024,2024-10,2024Q4,19.92,Profitable
+TXN-10061,2024-06-05,CUST-104,Home Office,North America,Office Supplies,Binders,1007.57,13,0.0,286.5,48.3,4.0,4.5,2024,2024-06,2024Q2,28.43,Profitable
+TXN-10062,2023-05-10,CUST-194,Corporate,Europe,Office Supplies,Binders,792.44,11,0.3,-147.48,43.55,4.0,2.9,2023,2023-05,2023Q2,-18.61,Loss-Making
+TXN-10063,2023-12-12,CUST-145,Corporate,Latin America,Technology,Smartphones,3168.11,4,0.1,697.77,139.21,6.0,3.4,2023,2023-12,2023Q4,22.02,Profitable
+TXN-10064,2024-02-24,CUST-156,Consumer,North America,Technology,Accessories,568.95,1,0.1,76.94,31.87,5.0,4.8,2024,2024-02,2024Q1,13.52,Profitable
+TXN-10065,2024-07-28,CUST-124,Home Office,Middle East,Furniture,Bookcases,463.5,1,0.1,38.74,26.85,1.0,3.6,2024,2024-07,2024Q3,8.36,Profitable
+TXN-10066,2024-10-27,CUST-213,Corporate,North America,Office Supplies,Storage,641.73,6,0.0,170.25,50.61,10.0,3.6,2024,2024-10,2024Q4,26.53,Profitable
+TXN-10067,2023-05-21,CUST-222,Corporate,North America,Furniture,Chairs,594.03,6,0.15,-49.03,43.04,5.0,5.0,2023,2023-05,2023Q2,-8.25,Loss-Making
+TXN-10068,2023-04-23,CUST-213,Consumer,Asia Pacific,Technology,Monitors,3164.62,3,0.05,1004.72,55.73,2.0,5.0,2023,2023-04,2023Q2,31.75,Profitable
+TXN-10069,2023-03-28,CUST-154,Consumer,Asia Pacific,Furniture,Chairs,1100.69,3,0.05,203.56,52.6,4.0,3.1,2023,2023-03,2023Q1,18.49,Profitable
+TXN-10070,2024-02-22,CUST-134,Consumer,Asia Pacific,Office Supplies,Binders,695.35,4,0.1,94.32,36.91,6.0,3.6,2024,2024-02,2024Q1,13.56,Profitable
+TXN-10071,2023-01-07,CUST-173,Consumer,North America,Technology,Laptops,5351.33,5,0.05,845.11,226.65,3.0,2.9,2023,2023-01,2023Q1,15.79,Profitable
+TXN-10072,2023-09-18,CUST-136,Consumer,Europe,Furniture,Tables,388.29,2,0.15,11.77,23.33,4.0,4.7,2023,2023-09,2023Q3,3.03,Profitable
+TXN-10073,2023-05-08,CUST-213,Consumer,North America,Furniture,Chairs,289.33,1,0.0,33.44,22.02,5.0,4.0,2023,2023-05,2023Q2,11.56,Profitable
+TXN-10074,2023-02-03,CUST-116,Consumer,Europe,Office Supplies,Storage,84.07,5,0.0,14.38,13.69,3.0,4.6,2023,2023-02,2023Q1,17.1,Profitable
+TXN-10075,2024-03-30,CUST-237,Home Office,Europe,Furniture,Desks,598.92,2,0.0,97.38,41.02,5.0,3.4,2024,2024-03,2024Q1,16.26,Profitable
+TXN-10076,2023-10-23,CUST-110,Consumer,Asia Pacific,Technology,Accessories,5733.86,5,0.05,858.17,239.75,2.0,4.2,2023,2023-10,2023Q4,14.97,Profitable
+TXN-10077,2023-09-01,CUST-180,Consumer,Europe,Technology,Smartphones,647.95,1,0.0,180.29,55.73,8.0,2.6,2023,2023-09,2023Q3,27.82,Profitable
+TXN-10078,2023-05-11,CUST-207,Corporate,North America,Furniture,Bookcases,730.77,3,0.2,-58.48,36.97,4.0,4.4,2023,2023-05,2023Q2,-8.0,Loss-Making
+TXN-10079,2023-01-12,CUST-161,Home Office,Asia Pacific,Furniture,Chairs,2535.4,6,0.1,323.88,107.45,7.0,3.5,2023,2023-01,2023Q1,12.77,Profitable
+TXN-10080,2023-01-16,CUST-244,Consumer,Europe,Office Supplies,Paper,244.2,7,0.0,55.14,33.26,7.0,3.7,2023,2023-01,2023Q1,22.58,Profitable
+TXN-10081,2024-02-06,CUST-202,Consumer,Europe,Technology,Monitors,1965.34,3,0.1,437.85,84.92,3.0,4.3,2024,2024-02,2024Q1,22.28,Profitable
+TXN-10082,2023-12-15,CUST-240,Corporate,Latin America,Furniture,Desks,891.31,3,0.2,-139.48,41.08,5.0,4.6,2023,2023-12,2023Q4,-15.65,Loss-Making
+TXN-10083,2024-02-20,CUST-195,Corporate,Middle East,Technology,Smartphones,1214.85,5,0.05,169.75,61.56,5.0,3.6,2024,2024-02,2024Q1,13.97,Profitable
+TXN-10084,2023-12-06,CUST-232,Corporate,North America,Furniture,Tables,917.46,4,0.1,24.56,53.48,5.0,3.9,2023,2023-12,2023Q4,2.68,Profitable
+TXN-10085,2024-08-07,CUST-242,Consumer,Asia Pacific,Technology,Smartphones,4939.44,5,0.0,1626.14,221.47,4.0,5.0,2024,2024-08,2024Q3,32.92,Profitable
+TXN-10086,2023-06-02,CUST-151,Consumer,Europe,Office Supplies,Paper,1498.6,13,0.0,279.95,65.88,5.0,3.9,2023,2023-06,2023Q2,18.68,Profitable
+TXN-10087,2024-05-20,CUST-102,Home Office,Latin America,Furniture,Bookcases,1618.71,3,0.1,-40.39,80.05,5.0,4.0,2024,2024-05,2024Q2,-2.5,Loss-Making
+TXN-10088,2023-01-03,CUST-112,Consumer,Europe,Furniture,Desks,1581.8,3,0.2,-95.15,73.58,6.0,4.6,2023,2023-01,2023Q1,-6.02,Loss-Making
+TXN-10089,2023-09-18,CUST-238,Consumer,Europe,Technology,Monitors,1761.0,2,0.05,467.32,86.87,5.0,4.2,2023,2023-09,2023Q3,26.54,Profitable
+TXN-10090,2023-10-16,CUST-105,Corporate,Latin America,Technology,Accessories,1060.66,1,0.05,403.95,52.2,3.0,4.4,2023,2023-10,2023Q4,38.08,Profitable
+TXN-10091,2023-05-13,CUST-144,Home Office,North America,Office Supplies,Paper,751.46,5,0.1,89.0,51.7,4.0,3.8,2023,2023-05,2023Q2,11.84,Profitable
+TXN-10092,2023-08-12,CUST-112,Corporate,Middle East,Furniture,Bookcases,1379.41,5,0.15,0.24,62.32,5.0,5.0,2023,2023-08,2023Q3,0.02,Profitable
+TXN-10093,2023-08-12,CUST-162,Consumer,North America,Office Supplies,Paper,678.57,4,0.0,185.71,33.49,2.0,2.8,2023,2023-08,2023Q3,27.37,Profitable
+TXN-10094,2024-04-18,CUST-219,Consumer,Latin America,Office Supplies,Storage,974.41,11,0.0,261.39,59.14,4.0,2.5,2024,2024-04,2024Q2,26.83,Profitable
+TXN-10095,2024-04-03,CUST-157,Consumer,North America,Furniture,Tables,1508.07,5,0.15,97.92,71.29,5.0,4.2,2024,2024-04,2024Q2,6.49,Profitable
+TXN-10096,2023-03-25,CUST-121,Consumer,Latin America,Office Supplies,Appliances,431.68,5,0.2,3.84,39.41,1.0,3.7,2023,2023-03,2023Q1,0.89,Profitable
+TXN-10097,2024-07-23,CUST-223,Corporate,Asia Pacific,Technology,Laptops,3337.0,4,0.1,953.64,141.66,1.0,4.0,2024,2024-07,2024Q3,28.58,Profitable
+TXN-10098,2024-07-15,CUST-230,Corporate,North America,Office Supplies,Paper,1634.46,14,0.05,164.54,70.4,8.0,4.7,2024,2024-07,2024Q3,10.07,Profitable
+TXN-10099,2024-06-04,CUST-162,Corporate,North America,Furniture,Tables,1206.94,5,0.0,335.7,61.19,4.0,4.8,2024,2024-06,2024Q2,27.81,Profitable
+TXN-10100,2023-04-12,CUST-235,Corporate,Asia Pacific,Technology,Monitors,4743.98,4,0.1,935.06,205.95,3.0,4.0,2023,2023-04,2023Q2,19.71,Profitable
+TXN-10101,2024-08-11,CUST-215,Consumer,North America,Office Supplies,Paper,257.52,2,0.15,11.61,34.33,4.0,5.0,2024,2024-08,2024Q3,4.51,Profitable
+TXN-10102,2023-08-11,CUST-140,Corporate,Latin America,Office Supplies,Paper,1586.91,11,0.05,363.65,81.69,9.0,4.4,2023,2023-08,2023Q3,22.92,Profitable
+TXN-10103,2023-01-22,CUST-226,Consumer,Europe,Office Supplies,Binders,1615.16,12,0.0,272.03,85.4,3.0,4.0,2023,2023-01,2023Q1,16.84,Profitable
+TXN-10104,2024-08-16,CUST-245,Corporate,North America,Furniture,Bookcases,836.34,2,0.05,189.94,42.86,2.0,3.8,2024,2024-08,2024Q3,22.71,Profitable
+TXN-10105,2023-11-28,CUST-148,Home Office,Asia Pacific,Office Supplies,Appliances,1424.95,12,0.05,243.98,70.77,7.0,3.7,2023,2023-11,2023Q4,17.12,Profitable
+TXN-10106,2024-07-31,CUST-178,Home Office,Europe,Technology,Accessories,2240.24,5,0.0,826.74,107.07,7.0,4.3,2024,2024-07,2024Q3,36.9,Profitable
+TXN-10107,2024-06-03,CUST-199,Home Office,North America,Technology,Smartphones,3441.23,5,0.15,60.14,160.06,4.0,4.5,2024,2024-06,2024Q2,1.75,Profitable
+TXN-10108,2023-03-25,CUST-229,Consumer,Asia Pacific,Technology,Monitors,2105.2,5,0.0,289.62,100.98,1.0,5.0,2023,2023-03,2023Q1,13.76,Profitable
+TXN-10109,2023-10-30,CUST-130,Consumer,North America,Technology,Smartphones,2484.87,4,0.15,55.09,116.74,4.0,3.9,2023,2023-10,2023Q4,2.22,Profitable
+TXN-10110,2023-10-11,CUST-220,Corporate,Europe,Furniture,Chairs,2075.87,4,0.05,303.15,105.32,8.0,5.0,2023,2023-10,2023Q4,14.6,Profitable
+TXN-10111,2023-11-30,CUST-229,Consumer,North America,Technology,Laptops,1391.08,5,0.05,61.11,61.47,5.0,4.2,2023,2023-11,2023Q4,4.39,Profitable
+TXN-10112,2023-07-04,CUST-138,Consumer,Europe,Furniture,Tables,2497.37,7,0.0,506.03,111.05,3.0,4.5,2023,2023-07,2023Q3,20.26,Profitable
+TXN-10113,2024-01-10,CUST-107,Home Office,North America,Furniture,Tables,1413.8,7,0.0,315.99,80.44,5.0,3.8,2024,2024-01,2024Q1,22.35,Profitable
+TXN-10114,2023-05-25,CUST-125,Home Office,Europe,Technology,Monitors,3941.14,4,0.1,1025.37,166.96,2.0,5.0,2023,2023-05,2023Q2,26.02,Profitable
+TXN-10115,2023-03-10,CUST-204,Consumer,Asia Pacific,Office Supplies,Paper,67.49,1,0.05,11.88,19.04,5.0,4.3,2023,2023-03,2023Q1,17.6,Profitable
+TXN-10116,2024-01-16,CUST-201,Consumer,Asia Pacific,Office Supplies,Paper,1118.96,7,0.05,198.93,55.73,5.0,3.1,2024,2024-01,2024Q1,17.78,Profitable
+TXN-10117,2024-08-23,CUST-242,Corporate,Asia Pacific,Furniture,Bookcases,282.05,1,0.05,-13.41,16.58,8.0,2.8,2024,2024-08,2024Q3,-4.75,Loss-Making
+TXN-10118,2023-01-03,CUST-184,Home Office,Europe,Furniture,Chairs,503.16,1,0.05,68.23,33.1,7.0,5.0,2023,2023-01,2023Q1,13.56,Profitable
+TXN-10119,2023-02-12,CUST-186,Home Office,Asia Pacific,Office Supplies,Storage,1657.64,11,0.0,427.58,76.18,5.0,3.7,2023,2023-02,2023Q1,25.79,Profitable
+TXN-10120,2023-11-30,CUST-224,Corporate,Europe,Furniture,Chairs,1492.72,3,0.05,130.84,66.5,3.0,5.0,2023,2023-11,2023Q4,8.77,Profitable
+TXN-10121,2024-08-11,CUST-231,Home Office,Europe,Technology,Monitors,1702.55,5,0.0,557.49,76.81,3.0,3.9,2024,2024-08,2024Q3,32.74,Profitable
+TXN-10122,2024-01-20,CUST-219,Corporate,North America,Technology,Smartphones,4040.59,4,0.0,1292.22,170.86,2.0,5.0,2024,2024-01,2024Q1,31.98,Profitable
+TXN-10123,2024-09-28,CUST-171,Corporate,Europe,Technology,Monitors,1315.64,3,0.15,199.24,72.96,6.0,3.9,2024,2024-09,2024Q3,15.14,Profitable
+TXN-10124,2024-08-03,CUST-148,Corporate,Latin America,Technology,Laptops,1686.84,5,0.1,174.8,84.62,1.0,4.3,2024,2024-08,2024Q3,10.36,Profitable
+TXN-10125,2024-08-12,CUST-176,Corporate,Europe,Office Supplies,Binders,227.03,2,0.05,55.37,27.93,3.0,4.2,2024,2024-08,2024Q3,24.39,Profitable
+TXN-10126,2024-07-07,CUST-131,Consumer,North America,Technology,Laptops,775.54,1,0.05,196.44,40.55,3.0,3.9,2024,2024-07,2024Q3,25.33,Profitable
+TXN-10127,2024-07-14,CUST-159,Consumer,Latin America,Technology,Laptops,869.41,2,0.1,128.39,43.58,1.0,4.0,2024,2024-07,2024Q3,14.77,Profitable
+TXN-10128,2024-09-05,CUST-134,Corporate,Europe,Technology,Monitors,1216.03,5,0.0,308.34,67.44,5.0,2.9,2024,2024-09,2024Q3,25.36,Profitable
+TXN-10129,2024-03-21,CUST-220,Home Office,North America,Technology,Monitors,4926.11,5,0.0,1592.44,206.92,6.0,3.3,2024,2024-03,2024Q1,32.33,Profitable
+TXN-10130,2024-02-10,CUST-131,Consumer,Latin America,Office Supplies,Paper,101.65,4,0.0,23.75,14.33,3.0,3.9,2024,2024-02,2024Q1,23.36,Profitable
+TXN-10131,2024-03-24,CUST-174,Home Office,North America,Office Supplies,Paper,300.26,3,0.15,37.38,24.83,8.0,1.9,2024,2024-03,2024Q1,12.45,Profitable
+TXN-10132,2024-11-08,CUST-181,Corporate,Asia Pacific,Furniture,Desks,3493.57,7,0.0,633.77,146.36,2.0,3.8,2024,2024-11,2024Q4,18.14,Profitable
+TXN-10133,2023-05-10,CUST-119,Corporate,Middle East,Furniture,Chairs,2112.99,4,0.1,72.24,108.58,6.0,4.2,2023,2023-05,2023Q2,3.42,Profitable
+TXN-10134,2024-04-26,CUST-235,Consumer,Europe,Technology,Laptops,2908.02,4,0.0,959.33,131.44,3.0,3.9,2024,2024-04,2024Q2,32.99,Profitable
+TXN-10135,2024-01-25,CUST-192,Consumer,Asia Pacific,Technology,Accessories,643.25,3,0.0,177.57,45.82,2.0,3.0,2024,2024-01,2024Q1,27.61,Profitable
+TXN-10136,2023-03-24,CUST-236,Consumer,North America,Technology,Accessories,1346.62,4,0.1,274.85,71.53,3.0,3.5,2023,2023-03,2023Q1,20.41,Profitable
+TXN-10137,2024-01-15,CUST-151,Consumer,Asia Pacific,Office Supplies,Paper,146.27,4,0.05,14.09,21.36,7.0,2.8,2024,2024-01,2024Q1,9.63,Profitable
+TXN-10138,2024-08-20,CUST-232,Consumer,Europe,Furniture,Desks,2454.88,5,0.15,-9.19,105.94,2.0,4.2,2024,2024-08,2024Q3,-0.37,Loss-Making
+TXN-10139,2023-08-01,CUST-181,Consumer,North America,Technology,Laptops,3626.79,5,0.15,357.73,153.07,3.0,4.8,2023,2023-08,2023Q3,9.86,Profitable
+TXN-10140,2023-08-15,CUST-141,Corporate,Latin America,Office Supplies,Storage,1113.16,9,0.1,63.29,58.28,6.0,3.5,2023,2023-08,2023Q3,5.69,Profitable
+TXN-10141,2023-08-20,CUST-120,Home Office,Europe,Furniture,Desks,2877.48,7,0.2,-27.21,122.21,4.0,3.9,2023,2023-08,2023Q3,-0.95,Loss-Making
+TXN-10142,2023-01-08,CUST-176,Consumer,Asia Pacific,Furniture,Bookcases,117.05,1,0.3,-19.55,24.43,2.0,3.4,2023,2023-01,2023Q1,-16.7,Loss-Making
+TXN-10143,2024-10-12,CUST-242,Home Office,Asia Pacific,Technology,Smartphones,506.63,2,0.0,167.09,37.76,3.0,3.1,2024,2024-10,2024Q4,32.98,Profitable
+TXN-10144,2024-07-14,CUST-135,Corporate,Asia Pacific,Furniture,Desks,2300.85,7,0.3,-471.96,113.01,7.0,5.0,2024,2024-07,2024Q3,-20.51,Loss-Making
+TXN-10145,2023-12-17,CUST-243,Home Office,Asia Pacific,Technology,Accessories,532.7,2,0.0,121.33,35.1,1.0,4.5,2023,2023-12,2023Q4,22.78,Profitable
+TXN-10146,2024-02-18,CUST-131,Consumer,North America,Office Supplies,Paper,1047.42,7,0.2,-13.21,52.07,5.0,4.1,2024,2024-02,2024Q1,-1.26,Loss-Making
+TXN-10147,2024-10-22,CUST-225,Home Office,Asia Pacific,Office Supplies,Appliances,143.32,6,0.15,7.84,55.73,1.0,4.4,2024,2024-10,2024Q4,5.47,Profitable
+TXN-10148,2024-03-11,CUST-126,Home Office,Europe,Technology,Monitors,2758.32,3,0.15,181.73,130.2,3.0,4.2,2024,2024-03,2024Q1,6.59,Profitable
+TXN-10149,2023-01-23,CUST-129,Consumer,Asia Pacific,Office Supplies,Binders,415.4,10,0.0,108.6,41.45,3.0,3.9,2023,2023-01,2023Q1,26.14,Profitable
+TXN-10150,2024-05-05,CUST-109,Corporate,Latin America,Furniture,Desks,1324.0,5,0.05,102.58,68.44,5.0,4.0,2024,2024-05,2024Q2,7.75,Profitable
+TXN-10151,2023-01-12,CUST-113,Corporate,Asia Pacific,Furniture,Tables,1101.95,7,0.05,73.21,56.79,5.0,4.7,2023,2023-01,2023Q1,6.64,Profitable
+TXN-10152,2023-08-15,CUST-136,Corporate,North America,Technology,Smartphones,3202.28,4,0.0,995.75,140.84,6.0,3.6,2023,2023-08,2023Q3,31.1,Profitable
+TXN-10153,2023-08-09,CUST-113,Corporate,North America,Technology,Monitors,1477.39,2,0.1,213.75,70.54,5.0,3.2,2023,2023-08,2023Q3,14.47,Profitable
+TXN-10154,2024-10-25,CUST-208,Consumer,Middle East,Technology,Monitors,3465.66,5,0.0,1037.25,150.19,3.0,3.9,2024,2024-10,2024Q4,29.93,Profitable
+TXN-10155,2024-09-19,CUST-212,Corporate,Asia Pacific,Office Supplies,Appliances,64.41,1,0.05,14.24,9.94,6.0,4.6,2024,2024-09,2024Q3,22.11,Profitable
+TXN-10156,2023-03-16,CUST-202,Corporate,Europe,Technology,Laptops,3535.89,3,0.0,936.26,146.92,3.0,4.5,2023,2023-03,2023Q1,26.48,Profitable
+TXN-10157,2024-07-16,CUST-246,Consumer,Europe,Office Supplies,Storage,364.74,4,0.15,-6.75,22.26,1.0,4.3,2024,2024-07,2024Q3,-1.85,Loss-Making
+TXN-10158,2024-10-02,CUST-123,Corporate,Asia Pacific,Technology,Monitors,287.92,1,0.15,23.34,55.73,4.0,3.8,2024,2024-10,2024Q4,8.11,Profitable
+TXN-10159,2023-08-08,CUST-234,Consumer,Latin America,Technology,Monitors,1079.53,2,0.15,69.21,65.24,4.0,4.0,2023,2023-08,2023Q3,6.41,Profitable
+TXN-10160,2024-03-16,CUST-120,Corporate,Europe,Technology,Accessories,1195.87,3,0.3,-124.91,64.04,1.0,3.8,2024,2024-03,2024Q1,-10.45,Loss-Making
+TXN-10161,2023-11-09,CUST-157,Home Office,North America,Office Supplies,Storage,324.84,3,0.0,61.6,19.77,8.0,4.0,2023,2023-11,2023Q4,18.96,Profitable
+TXN-10162,2024-10-25,CUST-160,Consumer,Europe,Furniture,Bookcases,448.07,1,0.1,69.78,27.45,4.0,4.7,2024,2024-10,2024Q4,15.57,Profitable
+TXN-10163,2024-05-31,CUST-101,Corporate,North America,Technology,Monitors,2911.77,5,0.1,603.39,123.71,3.0,4.1,2024,2024-05,2024Q2,20.72,Profitable
+TXN-10164,2023-08-31,CUST-162,Consumer,North America,Office Supplies,Paper,972.8,14,0.15,37.85,44.27,5.0,3.3,2023,2023-08,2023Q3,3.89,Profitable
+TXN-10165,2024-09-19,CUST-191,Consumer,Middle East,Furniture,Tables,3370.13,7,0.1,156.97,145.45,3.0,4.9,2024,2024-09,2024Q3,4.66,Profitable
+TXN-10166,2024-11-09,CUST-122,Home Office,Europe,Office Supplies,Binders,567.31,12,0.05,77.63,33.44,5.0,4.8,2024,2024-11,2024Q4,13.68,Profitable
+TXN-10167,2024-08-19,CUST-171,Corporate,Europe,Office Supplies,Appliances,1209.98,12,0.1,82.06,70.54,7.0,3.5,2024,2024-08,2024Q3,6.78,Profitable
+TXN-10168,2023-02-09,CUST-228,Consumer,Europe,Office Supplies,Appliances,160.39,4,0.15,10.29,30.77,3.0,4.8,2023,2023-02,2023Q1,6.42,Profitable
+TXN-10169,2023-05-09,CUST-162,Consumer,North America,Office Supplies,Paper,254.3,6,0.3,-46.56,28.91,5.0,3.5,2023,2023-05,2023Q2,-18.31,Loss-Making
+TXN-10170,2024-10-06,CUST-108,Home Office,Europe,Office Supplies,Appliances,356.06,2,0.15,24.19,28.43,4.0,2.4,2024,2024-10,2024Q4,6.79,Profitable
+TXN-10171,2023-05-11,CUST-175,Consumer,North America,Office Supplies,Appliances,29.38,1,0.0,5.89,15.18,3.0,4.5,2023,2023-05,2023Q2,20.05,Profitable
+TXN-10172,2023-06-25,CUST-227,Consumer,Latin America,Furniture,Bookcases,212.07,1,0.05,51.5,27.01,7.0,2.9,2023,2023-06,2023Q2,24.28,Profitable
+TXN-10173,2023-06-05,CUST-146,Consumer,Latin America,Technology,Monitors,678.91,3,0.1,42.9,36.41,5.0,4.2,2023,2023-06,2023Q2,6.32,Profitable
+TXN-10174,2024-04-04,CUST-244,Corporate,Asia Pacific,Furniture,Desks,2510.4,6,0.1,173.17,116.62,4.0,3.3,2024,2024-04,2024Q2,6.9,Profitable
+TXN-10175,2024-07-03,CUST-241,Home Office,Europe,Furniture,Desks,1491.67,3,0.05,162.45,81.83,5.0,4.2,2024,2024-07,2024Q3,10.89,Profitable
+TXN-10176,2024-03-01,CUST-118,Home Office,North America,Office Supplies,Binders,1287.19,12,0.15,34.78,62.12,5.0,5.0,2024,2024-03,2024Q1,2.7,Profitable
+TXN-10177,2024-04-09,CUST-129,Consumer,Europe,Technology,Smartphones,2334.83,3,0.05,730.29,99.68,8.0,2.8,2024,2024-04,2024Q2,31.28,Profitable
+TXN-10178,2024-09-23,CUST-226,Corporate,Europe,Office Supplies,Appliances,62.16,3,0.0,9.72,23.27,5.0,4.3,2024,2024-09,2024Q3,15.64,Profitable
+TXN-10179,2023-10-31,CUST-119,Consumer,Europe,Office Supplies,Storage,660.35,4,0.15,-10.58,38.23,4.0,3.9,2023,2023-10,2023Q4,-1.6,Loss-Making
+TXN-10180,2024-06-16,CUST-150,Consumer,Asia Pacific,Furniture,Bookcases,1385.72,4,0.0,224.83,76.16,4.0,2.7,2024,2024-06,2024Q2,16.22,Profitable
+TXN-10181,2023-12-27,CUST-100,Consumer,Europe,Office Supplies,Paper,896.47,12,0.1,80.89,50.25,5.0,2.9,2023,2023-12,2023Q4,9.02,Profitable
+TXN-10182,2024-02-28,CUST-241,Corporate,North America,Technology,Laptops,713.86,1,0.0,107.32,37.94,7.0,3.3,2024,2024-02,2024Q1,15.03,Profitable
+TXN-10183,2023-11-14,CUST-205,Consumer,Middle East,Furniture,Chairs,227.97,1,0.0,42.21,31.6,1.0,5.0,2023,2023-11,2023Q4,18.52,Profitable
+TXN-10184,2024-10-20,CUST-238,Consumer,North America,Furniture,Tables,2297.64,5,0.1,130.89,109.06,6.0,3.4,2024,2024-10,2024Q4,5.7,Profitable
+TXN-10185,2023-04-13,CUST-107,Home Office,North America,Office Supplies,Binders,99.29,4,0.1,8.6,18.1,3.0,3.4,2023,2023-04,2023Q2,8.66,Profitable
+TXN-10186,2024-02-16,CUST-183,Home Office,Europe,Technology,Laptops,5694.06,5,0.1,823.68,240.0,4.0,3.9,2024,2024-02,2024Q1,14.47,Profitable
+TXN-10187,2023-07-29,CUST-150,Home Office,Asia Pacific,Office Supplies,Appliances,601.25,5,0.2,-10.27,55.73,3.0,4.0,2023,2023-07,2023Q3,-1.71,Loss-Making
+TXN-10188,2024-02-23,CUST-164,Consumer,Europe,Office Supplies,Paper,964.58,9,0.1,86.42,56.63,5.0,4.5,2024,2024-02,2024Q1,8.96,Profitable
+TXN-10189,2024-10-19,CUST-198,Consumer,Europe,Office Supplies,Paper,177.32,2,0.05,47.8,27.28,2.0,4.0,2024,2024-10,2024Q4,26.96,Profitable
+TXN-10190,2024-11-09,CUST-133,Consumer,Europe,Technology,Monitors,3800.01,4,0.0,998.34,167.35,7.0,3.4,2024,2024-11,2024Q4,26.27,Profitable
+TXN-10191,2024-01-30,CUST-148,Consumer,Latin America,Furniture,Tables,773.22,4,0.1,47.47,38.64,5.0,3.8,2024,2024-01,2024Q1,6.14,Profitable
+TXN-10192,2023-12-29,CUST-150,Consumer,Asia Pacific,Furniture,Desks,295.25,2,0.0,50.82,35.93,6.0,3.6,2023,2023-12,2023Q4,17.21,Profitable
+TXN-10193,2023-07-20,CUST-212,Consumer,Asia Pacific,Technology,Laptops,2219.15,4,0.3,114.61,97.13,1.0,4.6,2023,2023-07,2023Q3,5.16,Profitable
+TXN-10194,2024-07-07,CUST-197,Consumer,North America,Technology,Smartphones,4306.28,5,0.3,-450.17,188.41,5.0,2.5,2024,2024-07,2024Q3,-10.45,Loss-Making
+TXN-10195,2023-10-07,CUST-224,Consumer,Asia Pacific,Furniture,Bookcases,1460.53,3,0.2,-7.23,75.83,8.0,3.4,2023,2023-10,2023Q4,-0.5,Loss-Making
+TXN-10196,2023-10-11,CUST-104,Consumer,Europe,Technology,Monitors,1545.33,2,0.1,148.67,77.48,4.0,4.1,2023,2023-10,2023Q4,9.62,Profitable
+TXN-10197,2023-07-03,CUST-119,Consumer,North America,Office Supplies,Binders,1096.1,12,0.05,189.37,56.35,7.0,3.1,2023,2023-07,2023Q3,17.28,Profitable
+TXN-10198,2023-08-04,CUST-242,Corporate,Latin America,Technology,Laptops,3176.57,3,0.05,595.01,148.61,5.0,3.9,2023,2023-08,2023Q3,18.73,Profitable
+TXN-10199,2023-12-31,CUST-147,Home Office,North America,Technology,Laptops,3117.95,3,0.0,1011.07,55.73,6.0,5.0,2023,2023-12,2023Q4,32.43,Profitable
+TXN-10200,2023-10-04,CUST-134,Consumer,Middle East,Technology,Accessories,721.37,2,0.15,88.73,39.75,6.0,4.3,2023,2023-10,2023Q4,12.3,Profitable
+TXN-10201,2024-07-02,CUST-240,Corporate,Asia Pacific,Furniture,Bookcases,1619.7,3,0.1,95.03,71.34,3.0,2.9,2024,2024-07,2024Q3,5.87,Profitable
+TXN-10202,2023-12-24,CUST-174,Consumer,North America,Office Supplies,Storage,1691.69,13,0.3,-374.93,83.12,4.0,3.9,2023,2023-12,2023Q4,-22.16,Loss-Making
+TXN-10203,2024-01-10,CUST-223,Corporate,North America,Technology,Laptops,3400.79,4,0.15,69.27,144.08,3.0,4.8,2024,2024-01,2024Q1,2.04,Profitable
+TXN-10204,2023-08-21,CUST-112,Corporate,Europe,Furniture,Desks,1243.75,7,0.05,166.65,63.74,8.0,3.9,2023,2023-08,2023Q3,13.4,Profitable
+TXN-10205,2024-07-17,CUST-247,Corporate,North America,Office Supplies,Appliances,390.16,6,0.1,25.45,23.78,8.0,3.9,2024,2024-07,2024Q3,6.52,Profitable
+TXN-10206,2024-07-14,CUST-178,Consumer,North America,Office Supplies,Paper,363.41,6,0.2,9.74,31.2,1.0,3.8,2024,2024-07,2024Q3,2.68,Profitable
+TXN-10207,2023-06-06,CUST-238,Home Office,North America,Furniture,Desks,971.76,4,0.2,-63.76,51.42,5.0,3.9,2023,2023-06,2023Q2,-6.56,Loss-Making
+TXN-10208,2024-02-05,CUST-159,Corporate,Asia Pacific,Technology,Accessories,1250.83,3,0.1,228.93,74.35,2.0,4.8,2024,2024-02,2024Q1,18.3,Profitable
+TXN-10209,2024-06-16,CUST-183,Corporate,Asia Pacific,Technology,Laptops,2694.0,4,0.15,135.21,125.45,5.0,3.7,2024,2024-06,2024Q2,5.02,Profitable
+TXN-10210,2024-02-01,CUST-199,Home Office,North America,Furniture,Bookcases,2759.15,6,0.0,541.82,128.92,1.0,3.9,2024,2024-02,2024Q1,19.64,Profitable
+TXN-10211,2023-09-20,CUST-135,Corporate,North America,Furniture,Chairs,2608.44,6,0.0,426.66,116.69,6.0,2.6,2023,2023-09,2023Q3,16.36,Profitable
+TXN-10212,2023-02-22,CUST-173,Consumer,Europe,Technology,Smartphones,1789.7,2,0.0,511.77,91.31,6.0,3.6,2023,2023-02,2023Q1,28.6,Profitable
+TXN-10213,2024-06-19,CUST-128,Consumer,Middle East,Furniture,Desks,3334.8,7,0.15,20.13,157.91,8.0,4.1,2024,2024-06,2024Q2,0.6,Profitable
+TXN-10214,2024-11-04,CUST-233,Consumer,North America,Technology,Accessories,2775.43,4,0.1,526.2,127.43,8.0,4.2,2024,2024-11,2024Q4,18.96,Profitable
+TXN-10215,2024-10-08,CUST-210,Corporate,Europe,Office Supplies,Binders,1150.1,8,0.0,270.97,63.07,5.0,3.4,2024,2024-10,2024Q4,23.56,Profitable
+TXN-10216,2023-08-06,CUST-103,Home Office,Middle East,Office Supplies,Appliances,1346.49,11,0.3,-191.38,60.37,2.0,3.6,2023,2023-08,2023Q3,-14.21,Loss-Making
+TXN-10217,2024-05-06,CUST-205,Home Office,Latin America,Technology,Accessories,1521.55,5,0.05,420.17,84.81,6.0,4.7,2024,2024-05,2024Q2,27.61,Profitable
+TXN-10218,2024-07-22,CUST-146,Consumer,Asia Pacific,Furniture,Desks,336.31,4,0.0,45.42,19.34,1.0,3.6,2024,2024-07,2024Q3,13.51,Profitable
+TXN-10219,2023-01-15,CUST-160,Home Office,Middle East,Furniture,Desks,999.24,2,0.05,111.41,56.19,2.0,4.0,2023,2023-01,2023Q1,11.15,Profitable
+TXN-10220,2024-05-07,CUST-207,Home Office,Middle East,Office Supplies,Binders,955.88,12,0.3,-80.14,47.17,1.0,4.5,2024,2024-05,2024Q2,-8.38,Loss-Making
+TXN-10221,2024-08-23,CUST-117,Corporate,North America,Furniture,Desks,349.52,4,0.15,0.47,38.53,6.0,3.4,2024,2024-08,2024Q3,0.13,Profitable
+TXN-10222,2023-01-08,CUST-195,Consumer,North America,Furniture,Chairs,329.21,2,0.15,8.03,28.15,6.0,3.7,2023,2023-01,2023Q1,2.44,Profitable
+TXN-10223,2023-09-12,CUST-203,Home Office,Asia Pacific,Technology,Laptops,2040.49,5,0.05,367.68,92.4,5.0,4.4,2023,2023-09,2023Q3,18.02,Profitable
+TXN-10224,2024-05-13,CUST-228,Consumer,Asia Pacific,Technology,Monitors,735.77,3,0.0,199.35,43.32,6.0,2.8,2024,2024-05,2024Q2,27.09,Profitable
+TXN-10225,2024-11-15,CUST-215,Consumer,Europe,Furniture,Chairs,410.01,2,0.2,-14.61,25.97,5.0,3.0,2024,2024-11,2024Q4,-3.56,Loss-Making
+TXN-10226,2024-08-02,CUST-238,Corporate,Europe,Technology,Accessories,1786.48,4,0.05,456.3,94.53,4.0,4.7,2024,2024-08,2024Q3,25.54,Profitable
+TXN-10227,2024-04-06,CUST-231,Home Office,Latin America,Furniture,Chairs,387.39,1,0.0,61.4,33.22,5.0,2.9,2024,2024-04,2024Q2,15.85,Profitable
+TXN-10228,2024-02-25,CUST-228,Consumer,Latin America,Office Supplies,Storage,1753.88,13,0.15,-11.51,88.25,1.0,4.4,2024,2024-02,2024Q1,-0.66,Loss-Making
+TXN-10229,2023-10-06,CUST-208,Consumer,North America,Office Supplies,Storage,1349.05,12,0.05,166.51,65.04,2.0,4.5,2023,2023-10,2023Q4,12.34,Profitable
+TXN-10230,2023-06-18,CUST-240,Consumer,North America,Technology,Laptops,1246.36,3,0.0,277.39,62.27,7.0,2.5,2023,2023-06,2023Q2,22.26,Profitable
+TXN-10231,2023-09-29,CUST-158,Consumer,Asia Pacific,Technology,Smartphones,969.66,1,0.0,255.76,51.02,9.0,3.7,2023,2023-09,2023Q3,26.38,Profitable
+TXN-10232,2024-09-26,CUST-248,Corporate,Asia Pacific,Office Supplies,Binders,683.38,9,0.05,126.13,35.52,4.0,4.1,2024,2024-09,2024Q3,18.46,Profitable
+TXN-10233,2024-01-13,CUST-225,Consumer,North America,Technology,Laptops,2050.44,4,0.3,-118.98,101.56,6.0,4.2,2024,2024-01,2024Q1,-5.8,Loss-Making
+TXN-10234,2023-03-06,CUST-180,Consumer,North America,Office Supplies,Appliances,164.58,1,0.0,36.93,28.36,4.0,4.3,2023,2023-03,2023Q1,22.44,Profitable
+TXN-10235,2023-11-11,CUST-182,Corporate,Europe,Furniture,Chairs,1027.48,3,0.05,144.9,62.27,4.0,4.7,2023,2023-11,2023Q4,14.1,Profitable
+TXN-10236,2024-05-28,CUST-219,Home Office,Europe,Technology,Smartphones,2418.35,3,0.15,422.44,121.37,2.0,4.5,2024,2024-05,2024Q2,17.47,Profitable
+TXN-10237,2023-05-04,CUST-212,Consumer,Europe,Technology,Monitors,802.36,1,0.05,187.14,55.73,6.0,3.3,2023,2023-05,2023Q2,23.32,Profitable
+TXN-10238,2024-05-03,CUST-118,Consumer,North America,Technology,Accessories,5708.36,5,0.15,504.23,55.73,5.0,3.6,2024,2024-05,2024Q2,8.83,Profitable
+TXN-10239,2023-05-08,CUST-153,Corporate,Middle East,Technology,Accessories,603.62,1,0.0,181.23,31.21,4.0,4.2,2023,2023-05,2023Q2,30.02,Profitable
+TXN-10240,2024-11-11,CUST-181,Corporate,Europe,Technology,Monitors,683.23,3,0.0,192.63,41.99,3.0,3.3,2024,2024-11,2024Q4,28.19,Profitable
+TXN-10241,2024-08-08,CUST-121,Consumer,Europe,Technology,Accessories,3446.98,3,0.05,689.21,144.72,8.0,5.0,2024,2024-08,2024Q3,19.99,Profitable
+TXN-10242,2023-05-14,CUST-126,Corporate,Asia Pacific,Furniture,Chairs,1060.18,3,0.1,104.48,64.73,6.0,4.0,2023,2023-05,2023Q2,9.85,Profitable
+TXN-10243,2023-09-05,CUST-121,Corporate,Europe,Technology,Laptops,664.66,4,0.2,49.89,36.0,5.0,4.4,2023,2023-09,2023Q3,7.51,Profitable
+TXN-10244,2023-09-19,CUST-244,Consumer,Asia Pacific,Technology,Monitors,935.8,1,0.05,274.15,47.61,8.0,3.3,2023,2023-09,2023Q3,29.3,Profitable
+TXN-10245,2023-09-05,CUST-191,Corporate,Asia Pacific,Technology,Monitors,364.23,1,0.15,35.07,19.89,4.0,3.9,2023,2023-09,2023Q3,9.63,Profitable
+TXN-10246,2023-11-10,CUST-174,Corporate,Europe,Technology,Smartphones,2986.03,3,0.05,376.62,130.11,4.0,4.9,2023,2023-11,2023Q4,12.61,Profitable
+TXN-10247,2024-08-25,CUST-107,Consumer,Europe,Office Supplies,Paper,1028.68,7,0.0,267.99,59.48,5.0,3.8,2024,2024-08,2024Q3,26.05,Profitable
+TXN-10248,2024-03-20,CUST-157,Consumer,Asia Pacific,Furniture,Tables,1074.64,3,0.2,13.61,49.27,3.0,4.6,2024,2024-03,2024Q1,1.27,Profitable
+TXN-10249,2023-05-19,CUST-103,Corporate,Europe,Furniture,Tables,3934.68,7,0.05,853.29,164.62,4.0,5.0,2023,2023-05,2023Q2,21.69,Profitable
+TXN-10250,2023-01-21,CUST-208,Home Office,Europe,Office Supplies,Storage,793.42,12,0.05,130.33,47.8,6.0,3.2,2023,2023-01,2023Q1,16.43,Profitable
+TXN-10251,2023-02-21,CUST-187,Consumer,North America,Office Supplies,Appliances,2026.49,14,0.05,395.94,103.59,5.0,3.7,2023,2023-02,2023Q1,19.54,Profitable
+TXN-10252,2023-04-19,CUST-134,Consumer,Europe,Office Supplies,Binders,1072.78,7,0.05,125.98,56.2,5.0,3.4,2023,2023-04,2023Q2,11.74,Profitable
+TXN-10253,2024-11-02,CUST-145,Consumer,Europe,Furniture,Bookcases,162.07,2,0.05,13.97,22.31,6.0,3.1,2024,2024-11,2024Q4,8.62,Profitable
+TXN-10254,2024-02-20,CUST-221,Consumer,North America,Technology,Laptops,1117.47,3,0.0,213.29,50.85,2.0,3.9,2024,2024-02,2024Q1,19.09,Profitable
+TXN-10255,2024-01-17,CUST-171,Home Office,Europe,Office Supplies,Storage,1042.49,10,0.05,127.32,55.73,6.0,5.0,2024,2024-01,2024Q1,12.21,Profitable
+TXN-10256,2023-04-03,CUST-147,Corporate,North America,Technology,Monitors,1179.46,1,0.0,411.9,55.73,4.0,4.1,2023,2023-04,2023Q2,34.92,Profitable
+TXN-10257,2023-04-13,CUST-152,Corporate,Asia Pacific,Office Supplies,Binders,1212.28,13,0.1,54.77,53.69,6.0,4.0,2023,2023-04,2023Q2,4.52,Profitable
+TXN-10258,2023-04-03,CUST-185,Home Office,Europe,Technology,Laptops,3540.78,5,0.0,1302.76,163.73,4.0,4.6,2023,2023-04,2023Q2,36.79,Profitable
+TXN-10259,2024-11-23,CUST-129,Corporate,North America,Technology,Smartphones,881.29,4,0.0,276.0,51.16,5.0,3.8,2024,2024-11,2024Q4,31.32,Profitable
+TXN-10260,2023-11-29,CUST-144,Home Office,North America,Office Supplies,Paper,203.98,3,0.0,48.51,27.74,8.0,4.2,2023,2023-11,2023Q4,23.78,Profitable
+TXN-10261,2024-10-05,CUST-159,Corporate,Asia Pacific,Office Supplies,Binders,155.14,2,0.1,13.95,27.3,4.0,4.1,2024,2024-10,2024Q4,8.99,Profitable
+TXN-10262,2024-02-13,CUST-235,Consumer,Europe,Furniture,Desks,995.12,2,0.15,75.28,45.1,6.0,3.2,2024,2024-02,2024Q1,7.56,Profitable
+TXN-10263,2024-07-24,CUST-170,Corporate,North America,Furniture,Desks,3865.95,7,0.1,515.92,176.69,4.0,5.0,2024,2024-07,2024Q3,13.35,Profitable
+TXN-10264,2024-11-12,CUST-112,Corporate,Europe,Furniture,Chairs,616.74,3,0.15,7.9,47.04,6.0,4.4,2024,2024-11,2024Q4,1.28,Profitable
+TXN-10265,2023-12-02,CUST-180,Corporate,North America,Furniture,Bookcases,422.95,1,0.0,53.04,40.7,5.0,2.8,2023,2023-12,2023Q4,12.54,Profitable
+TXN-10266,2024-11-15,CUST-248,Consumer,North America,Furniture,Desks,564.16,5,0.15,31.17,43.13,3.0,4.4,2024,2024-11,2024Q4,5.53,Profitable
+TXN-10267,2023-12-06,CUST-200,Consumer,North America,Technology,Laptops,2112.78,5,0.2,121.45,90.29,1.0,3.3,2023,2023-12,2023Q4,5.75,Profitable
+TXN-10268,2023-02-25,CUST-209,Home Office,North America,Office Supplies,Appliances,250.03,2,0.15,24.56,19.98,3.0,4.1,2023,2023-02,2023Q1,9.82,Profitable
+TXN-10269,2024-11-18,CUST-126,Home Office,North America,Office Supplies,Appliances,378.76,3,0.3,-72.28,20.6,4.0,4.8,2024,2024-11,2024Q4,-19.08,Loss-Making
+TXN-10270,2024-05-22,CUST-147,Consumer,North America,Technology,Monitors,3219.72,4,0.05,805.32,150.53,7.0,5.0,2024,2024-05,2024Q2,25.01,Profitable
+TXN-10271,2023-07-27,CUST-184,Consumer,Europe,Technology,Laptops,2833.7,3,0.05,486.51,129.74,2.0,3.8,2023,2023-07,2023Q3,17.17,Profitable
+TXN-10272,2024-11-25,CUST-127,Corporate,North America,Office Supplies,Appliances,579.21,6,0.05,50.92,42.47,3.0,4.1,2024,2024-11,2024Q4,8.79,Profitable
+TXN-10273,2023-07-08,CUST-245,Consumer,Latin America,Technology,Accessories,1628.62,5,0.05,470.49,71.54,5.0,3.9,2023,2023-07,2023Q3,28.89,Profitable
+TXN-10274,2023-09-17,CUST-242,Consumer,North America,Furniture,Chairs,3092.59,6,0.0,611.55,55.73,1.0,2.7,2023,2023-09,2023Q3,19.77,Profitable
+TXN-10275,2024-06-15,CUST-230,Corporate,Middle East,Office Supplies,Paper,656.88,6,0.1,71.32,33.17,4.0,5.0,2024,2024-06,2024Q2,10.86,Profitable
+TXN-10276,2023-01-29,CUST-139,Consumer,Latin America,Furniture,Bookcases,3234.69,6,0.1,316.34,144.42,7.0,3.4,2023,2023-01,2023Q1,9.78,Profitable
+TXN-10277,2023-09-13,CUST-172,Home Office,North America,Office Supplies,Binders,1030.51,9,0.05,138.27,65.73,4.0,4.2,2023,2023-09,2023Q3,13.42,Profitable
+TXN-10278,2023-12-16,CUST-246,Corporate,Asia Pacific,Furniture,Desks,797.08,4,0.0,155.77,55.73,4.0,3.4,2023,2023-12,2023Q4,19.54,Profitable
+TXN-10279,2023-03-25,CUST-230,Home Office,North America,Technology,Monitors,1326.86,3,0.0,304.19,60.67,3.0,3.5,2023,2023-03,2023Q1,22.93,Profitable
+TXN-10280,2024-09-28,CUST-112,Consumer,North America,Office Supplies,Binders,859.04,6,0.15,-21.31,42.46,4.0,3.3,2024,2024-09,2024Q3,-2.48,Loss-Making
+TXN-10281,2024-01-10,CUST-110,Corporate,Latin America,Technology,Smartphones,2908.75,3,0.0,831.38,130.18,4.0,3.9,2024,2024-01,2024Q1,28.58,Profitable
+TXN-10282,2024-03-14,CUST-205,Consumer,Europe,Technology,Laptops,2259.01,3,0.3,-159.35,108.64,5.0,3.1,2024,2024-03,2024Q1,-7.05,Loss-Making
+TXN-10283,2023-02-01,CUST-236,Home Office,North America,Furniture,Chairs,3259.57,7,0.1,373.34,137.72,7.0,3.5,2023,2023-02,2023Q1,11.45,Profitable
+TXN-10284,2023-07-06,CUST-188,Corporate,Latin America,Office Supplies,Storage,131.87,3,0.1,14.78,20.53,4.0,4.6,2023,2023-07,2023Q3,11.21,Profitable
+TXN-10285,2024-07-04,CUST-171,Consumer,Asia Pacific,Technology,Smartphones,5237.19,5,0.0,1307.24,231.0,3.0,4.3,2024,2024-07,2024Q3,24.96,Profitable
+TXN-10286,2023-09-04,CUST-171,Consumer,Asia Pacific,Technology,Smartphones,1607.28,3,0.0,434.7,83.88,1.0,4.7,2023,2023-09,2023Q3,27.05,Profitable
+TXN-10287,2023-11-04,CUST-188,Consumer,North America,Furniture,Tables,1258.97,6,0.15,84.94,56.43,8.0,2.7,2023,2023-11,2023Q4,6.75,Profitable
+TXN-10288,2024-04-25,CUST-228,Consumer,North America,Furniture,Desks,4012.55,7,0.0,600.29,169.65,5.0,3.7,2024,2024-04,2024Q2,14.96,Profitable
+TXN-10289,2023-08-17,CUST-115,Corporate,Asia Pacific,Furniture,Desks,1199.54,2,0.05,120.85,53.59,5.0,3.9,2023,2023-08,2023Q3,10.07,Profitable
+TXN-10290,2024-04-11,CUST-215,Corporate,Europe,Office Supplies,Storage,93.16,4,0.0,15.32,25.79,6.0,4.3,2024,2024-04,2024Q2,16.44,Profitable
+TXN-10291,2023-09-22,CUST-131,Consumer,Asia Pacific,Technology,Laptops,1045.79,3,0.0,356.68,54.67,4.0,3.6,2023,2023-09,2023Q3,34.11,Profitable
+TXN-10292,2023-09-30,CUST-184,Home Office,Middle East,Technology,Smartphones,510.34,3,0.05,121.42,40.92,3.0,3.2,2023,2023-09,2023Q3,23.79,Profitable
+TXN-10293,2023-05-29,CUST-214,Consumer,North America,Furniture,Bookcases,1193.88,3,0.0,267.04,64.75,2.0,2.5,2023,2023-05,2023Q2,22.37,Profitable
+TXN-10294,2023-06-26,CUST-142,Consumer,Europe,Furniture,Chairs,3130.74,7,0.05,390.22,146.12,3.0,3.7,2023,2023-06,2023Q2,12.46,Profitable
+TXN-10295,2024-11-26,CUST-127,Consumer,North America,Office Supplies,Binders,1420.0,8,0.05,149.43,81.16,5.0,3.9,2024,2024-11,2024Q4,10.52,Profitable
+TXN-10296,2023-09-07,CUST-217,Corporate,Asia Pacific,Office Supplies,Paper,353.89,8,0.15,-38.77,34.3,6.0,3.0,2023,2023-09,2023Q3,-10.96,Loss-Making
+TXN-10297,2023-10-09,CUST-194,Consumer,Asia Pacific,Technology,Monitors,875.61,1,0.05,199.09,52.1,5.0,4.0,2023,2023-10,2023Q4,22.74,Profitable
+TXN-10298,2024-04-13,CUST-215,Consumer,Europe,Technology,Monitors,920.58,1,0.0,269.5,44.15,6.0,3.9,2024,2024-04,2024Q2,29.28,Profitable
+TXN-10299,2023-04-22,CUST-207,Corporate,Asia Pacific,Office Supplies,Appliances,1272.39,8,0.1,113.45,62.43,6.0,3.7,2023,2023-04,2023Q2,8.92,Profitable
+TXN-10300,2023-08-25,CUST-154,Consumer,North America,Furniture,Chairs,229.92,2,0.1,14.87,14.85,5.0,5.0,2023,2023-08,2023Q3,6.47,Profitable
+TXN-10301,2024-08-24,CUST-222,Corporate,Europe,Technology,Monitors,1182.75,1,0.0,289.9,55.2,6.0,2.7,2024,2024-08,2024Q3,24.51,Profitable
+TXN-10302,2024-09-04,CUST-210,Corporate,North America,Furniture,Desks,508.25,1,0.0,94.69,43.25,4.0,4.2,2024,2024-09,2024Q3,18.63,Profitable
+TXN-10303,2024-06-12,CUST-189,Consumer,Latin America,Technology,Laptops,5164.77,5,0.1,1020.18,217.11,6.0,3.4,2024,2024-06,2024Q2,19.75,Profitable
+TXN-10304,2024-02-11,CUST-125,Home Office,North America,Technology,Accessories,1678.46,2,0.0,488.91,90.7,4.0,4.3,2024,2024-02,2024Q1,29.13,Profitable
+TXN-10305,2024-07-09,CUST-218,Corporate,Asia Pacific,Technology,Accessories,691.93,3,0.0,207.91,33.61,5.0,3.4,2024,2024-07,2024Q3,30.05,Profitable
+TXN-10306,2023-11-23,CUST-206,Home Office,Europe,Office Supplies,Paper,1771.15,14,0.0,225.14,80.19,5.0,2.6,2023,2023-11,2023Q4,12.71,Profitable
+TXN-10307,2023-07-09,CUST-231,Consumer,North America,Office Supplies,Binders,246.36,8,0.05,43.77,33.54,4.0,4.1,2023,2023-07,2023Q3,17.77,Profitable
+TXN-10308,2023-11-09,CUST-129,Corporate,Europe,Furniture,Chairs,574.16,2,0.15,19.89,30.9,5.0,4.7,2023,2023-11,2023Q4,3.46,Profitable
+TXN-10309,2024-09-25,CUST-207,Consumer,Latin America,Technology,Smartphones,823.96,2,0.05,209.0,44.46,5.0,3.9,2024,2024-09,2024Q3,25.37,Profitable
+TXN-10310,2024-02-20,CUST-134,Home Office,Europe,Office Supplies,Binders,899.77,10,0.05,216.83,53.06,7.0,4.5,2024,2024-02,2024Q1,24.1,Profitable
+TXN-10311,2023-04-23,CUST-172,Consumer,Asia Pacific,Technology,Accessories,671.74,1,0.05,177.98,47.02,2.0,3.5,2023,2023-04,2023Q2,26.5,Profitable
+TXN-10312,2023-01-25,CUST-177,Consumer,North America,Technology,Accessories,874.47,5,0.2,25.15,46.07,3.0,3.3,2023,2023-01,2023Q1,2.88,Profitable
+TXN-10313,2023-09-15,CUST-175,Consumer,Middle East,Technology,Monitors,1505.29,2,0.15,98.49,70.17,7.0,3.1,2023,2023-09,2023Q3,6.54,Profitable
+TXN-10314,2024-10-03,CUST-158,Consumer,Europe,Office Supplies,Binders,1075.61,14,0.0,312.6,49.89,2.0,3.9,2024,2024-10,2024Q4,29.06,Profitable
+TXN-10315,2023-03-04,CUST-219,Consumer,North America,Technology,Monitors,3112.81,5,0.1,341.23,136.15,3.0,4.6,2023,2023-03,2023Q1,10.96,Profitable
+TXN-10316,2024-01-16,CUST-136,Corporate,Europe,Furniture,Tables,327.82,2,0.0,65.07,24.04,5.0,4.5,2024,2024-01,2024Q1,19.85,Profitable
+TXN-10317,2023-10-08,CUST-169,Consumer,Europe,Technology,Smartphones,838.06,4,0.1,179.31,43.45,3.0,3.1,2023,2023-10,2023Q4,21.4,Profitable
+TXN-10318,2024-07-03,CUST-169,Home Office,Asia Pacific,Technology,Monitors,2031.14,2,0.0,457.67,99.37,3.0,4.0,2024,2024-07,2024Q3,22.53,Profitable
+TXN-10319,2023-10-27,CUST-133,Consumer,Europe,Furniture,Tables,3529.11,6,0.05,431.17,55.73,8.0,2.5,2023,2023-10,2023Q4,12.22,Profitable
+TXN-10320,2023-07-13,CUST-159,Corporate,Europe,Furniture,Bookcases,1697.72,3,0.0,130.33,75.49,5.0,3.3,2023,2023-07,2023Q3,7.68,Profitable
+TXN-10321,2023-11-02,CUST-239,Consumer,Latin America,Office Supplies,Storage,612.98,5,0.15,42.49,31.58,4.0,4.6,2023,2023-11,2023Q4,6.93,Profitable
+TXN-10322,2023-01-12,CUST-126,Corporate,Asia Pacific,Furniture,Tables,322.8,4,0.0,65.39,33.28,6.0,3.1,2023,2023-01,2023Q1,20.26,Profitable
+TXN-10323,2023-12-27,CUST-217,Consumer,North America,Technology,Smartphones,556.22,2,0.0,132.19,36.82,7.0,3.6,2023,2023-12,2023Q4,23.77,Profitable
+TXN-10324,2024-08-10,CUST-189,Consumer,North America,Technology,Monitors,1313.7,2,0.05,324.06,68.51,3.0,3.4,2024,2024-08,2024Q3,24.67,Profitable
+TXN-10325,2024-11-01,CUST-156,Home Office,North America,Office Supplies,Appliances,296.62,7,0.05,22.71,55.73,7.0,3.0,2024,2024-11,2024Q4,7.66,Profitable
+TXN-10326,2023-02-05,CUST-121,Corporate,Asia Pacific,Office Supplies,Storage,855.42,13,0.1,73.58,58.14,3.0,3.5,2023,2023-02,2023Q1,8.6,Profitable
+TXN-10327,2024-03-27,CUST-248,Corporate,Europe,Technology,Smartphones,868.86,1,0.1,53.43,42.45,6.0,4.0,2024,2024-03,2024Q1,6.15,Profitable
+TXN-10328,2023-04-19,CUST-126,Consumer,Asia Pacific,Office Supplies,Binders,810.24,5,0.1,107.21,44.54,5.0,3.8,2023,2023-04,2023Q2,13.23,Profitable
+TXN-10329,2023-09-08,CUST-134,Home Office,Europe,Office Supplies,Binders,1010.06,13,0.3,-168.69,55.0,2.0,3.5,2023,2023-09,2023Q3,-16.7,Loss-Making
+TXN-10330,2024-06-11,CUST-198,Home Office,Europe,Technology,Laptops,471.03,1,0.05,99.3,41.03,8.0,4.2,2024,2024-06,2024Q2,21.08,Profitable
+TXN-10331,2024-11-03,CUST-230,Corporate,Asia Pacific,Technology,Monitors,885.64,1,0.15,93.78,53.9,4.0,3.4,2024,2024-11,2024Q4,10.59,Profitable
+TXN-10332,2023-04-21,CUST-208,Consumer,North America,Technology,Smartphones,2099.23,3,0.05,571.85,100.68,3.0,4.1,2023,2023-04,2023Q2,27.24,Profitable
+TXN-10333,2023-07-30,CUST-138,Home Office,Europe,Technology,Accessories,2458.99,3,0.2,-117.58,111.34,5.0,5.0,2023,2023-07,2023Q3,-4.78,Loss-Making
+TXN-10334,2023-08-08,CUST-164,Home Office,Europe,Technology,Accessories,1599.19,3,0.2,151.08,88.9,5.0,4.3,2023,2023-08,2023Q3,9.45,Profitable
+TXN-10335,2024-10-13,CUST-150,Home Office,North America,Technology,Laptops,5869.69,5,0.1,1298.29,247.71,2.0,3.9,2024,2024-10,2024Q4,22.12,Profitable
+TXN-10336,2024-06-06,CUST-191,Home Office,North America,Technology,Monitors,758.72,1,0.05,227.26,36.59,5.0,2.4,2024,2024-06,2024Q2,29.95,Profitable
+TXN-10337,2023-11-30,CUST-134,Corporate,Middle East,Furniture,Desks,2846.73,5,0.0,482.05,126.61,6.0,3.3,2023,2023-11,2023Q4,16.93,Profitable
+TXN-10338,2023-09-01,CUST-163,Home Office,Middle East,Furniture,Desks,365.54,2,0.05,79.56,31.66,1.0,5.0,2023,2023-09,2023Q3,21.77,Profitable
+TXN-10339,2024-11-03,CUST-100,Consumer,Asia Pacific,Technology,Monitors,738.54,2,0.0,202.31,36.51,4.0,3.7,2024,2024-11,2024Q4,27.39,Profitable
+TXN-10340,2023-10-19,CUST-222,Corporate,Europe,Technology,Monitors,1383.43,3,0.0,351.8,68.99,3.0,4.1,2023,2023-10,2023Q4,25.43,Profitable
+TXN-10341,2023-10-31,CUST-138,Corporate,North America,Technology,Smartphones,3246.39,4,0.15,356.37,137.34,4.0,4.3,2023,2023-10,2023Q4,10.98,Profitable
+TXN-10342,2024-10-25,CUST-185,Consumer,Europe,Office Supplies,Paper,125.92,1,0.0,22.58,25.76,1.0,4.9,2024,2024-10,2024Q4,17.93,Profitable
+TXN-10343,2023-09-03,CUST-248,Consumer,North America,Furniture,Chairs,1234.9,4,0.05,211.33,69.44,2.0,3.9,2023,2023-09,2023Q3,17.11,Profitable
+TXN-10344,2023-07-15,CUST-212,Corporate,North America,Technology,Accessories,813.03,1,0.05,123.46,37.81,6.0,3.5,2023,2023-07,2023Q3,15.19,Profitable
+TXN-10345,2024-11-09,CUST-218,Consumer,North America,Office Supplies,Storage,1147.19,10,0.0,261.39,55.73,7.0,4.0,2024,2024-11,2024Q4,22.79,Profitable
+TXN-10346,2023-01-29,CUST-134,Consumer,Europe,Furniture,Bookcases,3776.18,7,0.0,559.76,165.54,7.0,5.0,2023,2023-01,2023Q1,14.82,Profitable
+TXN-10347,2023-07-14,CUST-108,Corporate,Middle East,Technology,Accessories,1933.4,2,0.0,744.71,83.25,6.0,3.5,2023,2023-07,2023Q3,38.52,Profitable
+TXN-10348,2023-01-12,CUST-188,Consumer,North America,Furniture,Chairs,1164.51,7,0.3,-222.34,65.27,6.0,2.3,2023,2023-01,2023Q1,-19.09,Loss-Making
+TXN-10349,2024-10-19,CUST-158,Consumer,Asia Pacific,Furniture,Bookcases,478.31,1,0.05,60.04,55.73,6.0,3.2,2024,2024-10,2024Q4,12.55,Profitable
+TXN-10350,2023-09-26,CUST-124,Consumer,Asia Pacific,Technology,Smartphones,1448.55,2,0.0,289.88,78.57,9.0,2.9,2023,2023-09,2023Q3,20.01,Profitable
+TXN-10351,2024-03-14,CUST-246,Home Office,North America,Office Supplies,Paper,1083.92,8,0.05,190.93,51.97,4.0,3.9,2024,2024-03,2024Q1,17.61,Profitable
+TXN-10352,2024-03-14,CUST-191,Corporate,Europe,Furniture,Tables,530.54,1,0.3,-66.9,44.02,3.0,5.0,2024,2024-03,2024Q1,-12.61,Loss-Making
+TXN-10353,2023-10-21,CUST-176,Corporate,Europe,Technology,Monitors,3436.92,4,0.3,-572.25,145.03,8.0,2.4,2023,2023-10,2023Q4,-16.65,Loss-Making
+TXN-10354,2024-09-18,CUST-163,Corporate,Asia Pacific,Furniture,Chairs,2721.36,7,0.0,340.84,126.97,3.0,3.3,2024,2024-09,2024Q3,12.52,Profitable
+TXN-10355,2024-04-10,CUST-187,Corporate,North America,Technology,Smartphones,586.44,3,0.0,182.23,44.38,8.0,4.1,2024,2024-04,2024Q2,31.07,Profitable
+TXN-10356,2024-08-11,CUST-186,Consumer,Latin America,Technology,Monitors,689.39,1,0.0,243.58,40.89,5.0,4.2,2024,2024-08,2024Q3,35.33,Profitable
+TXN-10357,2023-03-16,CUST-241,Consumer,North America,Furniture,Chairs,255.08,2,0.1,3.96,20.28,4.0,3.0,2023,2023-03,2023Q1,1.55,Profitable
+TXN-10358,2024-05-22,CUST-225,Corporate,Latin America,Furniture,Bookcases,500.37,1,0.1,51.3,43.28,2.0,4.3,2024,2024-05,2024Q2,10.25,Profitable
+TXN-10359,2024-03-14,CUST-245,Consumer,Europe,Furniture,Desks,115.04,1,0.0,12.14,15.27,5.0,4.7,2024,2024-03,2024Q1,10.55,Profitable
+TXN-10360,2023-01-15,CUST-103,Corporate,Asia Pacific,Office Supplies,Appliances,176.67,3,0.1,14.17,26.21,7.0,4.1,2023,2023-01,2023Q1,8.02,Profitable
+TXN-10361,2024-09-14,CUST-101,Home Office,North America,Office Supplies,Storage,499.13,8,0.1,40.14,27.72,4.0,2.7,2024,2024-09,2024Q3,8.04,Profitable
+TXN-10362,2024-05-22,CUST-172,Corporate,North America,Furniture,Bookcases,2818.15,7,0.0,358.1,125.44,6.0,3.6,2024,2024-05,2024Q2,12.71,Profitable
+TXN-10363,2023-03-30,CUST-130,Home Office,Europe,Technology,Smartphones,2326.94,2,0.1,374.89,104.32,2.0,5.0,2023,2023-03,2023Q1,16.11,Profitable
+TXN-10364,2023-07-11,CUST-168,Consumer,Europe,Technology,Accessories,1117.59,1,0.05,192.9,64.73,1.0,3.3,2023,2023-07,2023Q3,17.26,Profitable
+TXN-10365,2023-05-24,CUST-210,Consumer,Latin America,Technology,Monitors,1998.54,2,0.05,369.66,103.18,6.0,3.5,2023,2023-05,2023Q2,18.5,Profitable
+TXN-10366,2024-11-16,CUST-174,Corporate,North America,Technology,Accessories,1679.92,5,0.0,457.62,91.24,7.0,2.9,2024,2024-11,2024Q4,27.24,Profitable
+TXN-10367,2023-08-10,CUST-158,Home Office,Middle East,Technology,Accessories,4967.04,5,0.1,1004.71,208.73,5.0,3.7,2023,2023-08,2023Q3,20.23,Profitable
+TXN-10368,2024-09-07,CUST-106,Corporate,Europe,Office Supplies,Appliances,518.08,11,0.15,22.61,36.7,6.0,3.2,2024,2024-09,2024Q3,4.36,Profitable
+TXN-10369,2024-11-29,CUST-226,Consumer,Asia Pacific,Office Supplies,Binders,1848.69,14,0.05,466.97,97.39,4.0,3.6,2024,2024-11,2024Q4,25.26,Profitable
+TXN-10370,2024-09-19,CUST-181,Consumer,Latin America,Technology,Smartphones,1034.57,2,0.05,124.61,51.79,6.0,3.3,2024,2024-09,2024Q3,12.04,Profitable
+TXN-10371,2023-12-18,CUST-215,Corporate,Middle East,Technology,Monitors,3519.71,5,0.05,952.55,155.9,4.0,3.1,2023,2023-12,2023Q4,27.06,Profitable
+TXN-10372,2024-01-27,CUST-190,Consumer,North America,Furniture,Tables,1422.53,4,0.05,172.44,77.6,6.0,3.5,2024,2024-01,2024Q1,12.12,Profitable
+TXN-10373,2024-09-25,CUST-227,Consumer,Europe,Technology,Smartphones,2254.73,2,0.1,457.55,55.73,4.0,3.4,2024,2024-09,2024Q3,20.29,Profitable
+TXN-10374,2024-03-01,CUST-165,Consumer,Latin America,Office Supplies,Paper,1958.68,13,0.0,690.25,84.7,5.0,4.0,2024,2024-03,2024Q1,35.24,Profitable
+TXN-10375,2023-04-07,CUST-100,Consumer,Europe,Technology,Accessories,931.23,1,0.1,144.04,58.3,4.0,3.4,2023,2023-04,2023Q2,15.47,Profitable
+TXN-10376,2023-10-22,CUST-178,Corporate,Asia Pacific,Technology,Smartphones,1901.31,3,0.15,2.95,87.47,1.0,4.5,2023,2023-10,2023Q4,0.16,Profitable
+TXN-10377,2024-05-20,CUST-167,Home Office,Latin America,Technology,Laptops,711.39,1,0.0,148.64,49.83,3.0,4.7,2024,2024-05,2024Q2,20.89,Profitable
+TXN-10378,2023-03-06,CUST-212,Consumer,North America,Technology,Accessories,857.99,4,0.05,167.41,46.86,1.0,4.1,2023,2023-03,2023Q1,19.51,Profitable
+TXN-10379,2024-09-01,CUST-130,Consumer,Asia Pacific,Office Supplies,Paper,610.8,9,0.15,31.55,35.1,5.0,3.8,2024,2024-09,2024Q3,5.17,Profitable
+TXN-10380,2024-06-11,CUST-222,Home Office,North America,Furniture,Chairs,1544.82,3,0.0,178.37,82.85,5.0,4.0,2024,2024-06,2024Q2,11.55,Profitable
+TXN-10381,2023-04-18,CUST-178,Home Office,Middle East,Office Supplies,Appliances,124.14,3,0.1,10.95,26.56,2.0,3.4,2023,2023-04,2023Q2,8.82,Profitable
+TXN-10382,2023-05-09,CUST-157,Consumer,Europe,Furniture,Bookcases,2872.13,5,0.3,-264.09,138.96,4.0,3.8,2023,2023-05,2023Q2,-9.19,Loss-Making
+TXN-10383,2024-09-12,CUST-154,Consumer,Middle East,Technology,Accessories,5103.04,5,0.0,1128.75,212.04,5.0,4.1,2024,2024-09,2024Q3,22.12,Profitable
+TXN-10384,2024-08-16,CUST-142,Consumer,North America,Technology,Monitors,2245.25,2,0.0,725.42,106.74,4.0,4.8,2024,2024-08,2024Q3,32.31,Profitable
+TXN-10385,2023-07-28,CUST-196,Consumer,North America,Technology,Monitors,1129.6,1,0.05,293.78,54.05,6.0,2.3,2023,2023-07,2023Q3,26.01,Profitable
+TXN-10386,2024-09-30,CUST-135,Corporate,Europe,Technology,Monitors,353.23,2,0.05,58.31,20.24,2.0,4.5,2024,2024-09,2024Q3,16.51,Profitable
+TXN-10387,2023-06-15,CUST-140,Consumer,North America,Technology,Laptops,393.18,1,0.0,89.23,26.88,4.0,4.2,2023,2023-06,2023Q2,22.69,Profitable
+TXN-10388,2024-11-25,CUST-173,Corporate,North America,Technology,Laptops,779.34,1,0.05,235.89,51.37,5.0,3.8,2024,2024-11,2024Q4,30.27,Profitable
+TXN-10389,2024-02-08,CUST-219,Corporate,Latin America,Technology,Accessories,2696.64,4,0.0,795.74,121.34,5.0,4.1,2024,2024-02,2024Q1,29.51,Profitable
+TXN-10390,2023-12-04,CUST-230,Consumer,Latin America,Furniture,Chairs,2128.32,7,0.1,116.87,106.06,5.0,4.8,2023,2023-12,2023Q4,5.49,Profitable
+TXN-10391,2023-02-15,CUST-145,Corporate,North America,Office Supplies,Storage,234.58,10,0.0,67.37,23.67,1.0,3.9,2023,2023-02,2023Q1,28.72,Profitable
+TXN-10392,2023-03-12,CUST-177,Consumer,North America,Technology,Smartphones,712.84,4,0.0,283.41,52.86,3.0,2.2,2023,2023-03,2023Q1,39.76,Profitable
+TXN-10393,2023-05-20,CUST-143,Corporate,Asia Pacific,Furniture,Tables,576.78,4,0.05,29.33,35.83,2.0,4.4,2023,2023-05,2023Q2,5.09,Profitable
+TXN-10394,2023-10-03,CUST-145,Consumer,Asia Pacific,Office Supplies,Appliances,252.05,3,0.05,47.47,28.05,4.0,3.4,2023,2023-10,2023Q4,18.83,Profitable
+TXN-10395,2023-05-03,CUST-216,Consumer,Europe,Office Supplies,Paper,245.77,5,0.0,60.68,18.47,5.0,3.0,2023,2023-05,2023Q2,24.69,Profitable
+TXN-10396,2024-06-18,CUST-136,Consumer,North America,Technology,Smartphones,967.86,5,0.15,84.61,57.8,5.0,4.0,2024,2024-06,2024Q2,8.74,Profitable
+TXN-10397,2024-09-22,CUST-113,Consumer,Asia Pacific,Technology,Accessories,421.85,1,0.15,44.91,38.11,4.0,3.9,2024,2024-09,2024Q3,10.65,Profitable
+TXN-10398,2024-02-01,CUST-197,Consumer,Asia Pacific,Office Supplies,Storage,425.73,12,0.15,16.44,33.86,6.0,3.1,2024,2024-02,2024Q1,3.86,Profitable
+TXN-10399,2024-03-22,CUST-226,Consumer,Europe,Technology,Monitors,1390.56,2,0.15,197.2,68.33,3.0,4.8,2024,2024-03,2024Q1,14.18,Profitable
+TXN-10400,2024-10-22,CUST-149,Consumer,Latin America,Furniture,Chairs,1503.0,6,0.15,1.64,82.37,6.0,3.5,2024,2024-10,2024Q4,0.11,Profitable
+TXN-10401,2024-03-21,CUST-221,Consumer,Asia Pacific,Technology,Accessories,1198.37,5,0.05,181.74,62.6,6.0,3.3,2024,2024-03,2024Q1,15.17,Profitable
+TXN-10402,2023-12-18,CUST-147,Consumer,North America,Office Supplies,Paper,252.21,10,0.05,38.76,30.93,2.0,2.8,2023,2023-12,2023Q4,15.37,Profitable
+TXN-10403,2023-12-09,CUST-130,Consumer,Europe,Office Supplies,Paper,157.96,5,0.0,51.89,22.74,2.0,3.2,2023,2023-12,2023Q4,32.85,Profitable
+TXN-10404,2024-06-25,CUST-152,Consumer,Asia Pacific,Office Supplies,Paper,108.17,1,0.1,4.75,23.34,6.0,2.8,2024,2024-06,2024Q2,4.39,Profitable
+TXN-10405,2023-10-02,CUST-122,Consumer,North America,Technology,Smartphones,418.07,2,0.2,36.1,26.72,9.0,4.3,2023,2023-10,2023Q4,8.63,Profitable
+TXN-10406,2024-11-28,CUST-175,Home Office,Asia Pacific,Furniture,Chairs,787.34,2,0.0,125.38,44.38,4.0,4.6,2024,2024-11,2024Q4,15.92,Profitable
+TXN-10407,2023-05-31,CUST-172,Consumer,Latin America,Furniture,Desks,454.0,1,0.0,59.21,55.73,3.0,4.5,2023,2023-05,2023Q2,13.04,Profitable
+TXN-10408,2023-09-12,CUST-242,Consumer,Asia Pacific,Furniture,Bookcases,2209.07,5,0.0,522.16,99.89,2.0,4.0,2023,2023-09,2023Q3,23.64,Profitable
+TXN-10409,2023-08-07,CUST-222,Consumer,Asia Pacific,Furniture,Tables,1000.91,2,0.0,245.78,62.74,4.0,4.0,2023,2023-08,2023Q3,24.56,Profitable
+TXN-10410,2024-11-24,CUST-127,Home Office,North America,Office Supplies,Storage,1150.11,13,0.1,65.6,58.27,4.0,4.1,2024,2024-11,2024Q4,5.7,Profitable
+TXN-10411,2024-06-28,CUST-170,Corporate,Asia Pacific,Office Supplies,Paper,122.13,6,0.0,18.12,13.95,3.0,3.9,2024,2024-06,2024Q2,14.84,Profitable
+TXN-10412,2023-08-03,CUST-197,Home Office,Europe,Office Supplies,Paper,1921.41,14,0.05,386.92,88.38,3.0,5.0,2023,2023-08,2023Q3,20.14,Profitable
+TXN-10413,2024-02-29,CUST-127,Consumer,North America,Technology,Smartphones,1075.64,2,0.0,397.79,48.36,6.0,4.6,2024,2024-02,2024Q1,36.98,Profitable
+TXN-10414,2023-05-12,CUST-158,Consumer,Europe,Technology,Monitors,862.83,3,0.05,163.87,56.65,1.0,3.8,2023,2023-05,2023Q2,18.99,Profitable
+TXN-10415,2024-11-27,CUST-210,Corporate,Europe,Office Supplies,Paper,314.79,4,0.15,25.04,37.53,5.0,3.2,2024,2024-11,2024Q4,7.95,Profitable
+TXN-10416,2024-04-13,CUST-155,Corporate,Latin America,Technology,Smartphones,2942.29,4,0.0,797.53,130.73,7.0,3.7,2024,2024-04,2024Q2,27.11,Profitable
+TXN-10417,2024-02-07,CUST-144,Consumer,North America,Technology,Monitors,4687.7,4,0.0,1199.07,211.31,3.0,3.1,2024,2024-02,2024Q1,25.58,Profitable
+TXN-10418,2024-03-28,CUST-221,Consumer,Asia Pacific,Office Supplies,Binders,101.06,1,0.1,9.8,55.73,4.0,3.2,2024,2024-03,2024Q1,9.7,Profitable
+TXN-10419,2024-03-20,CUST-139,Consumer,North America,Office Supplies,Storage,267.75,8,0.2,11.84,25.25,1.0,4.8,2024,2024-03,2024Q1,4.42,Profitable
+TXN-10420,2023-03-12,CUST-120,Consumer,North America,Office Supplies,Appliances,538.3,6,0.2,-17.64,31.79,1.0,3.9,2023,2023-03,2023Q1,-3.28,Loss-Making
+TXN-10421,2023-02-26,CUST-192,Home Office,Asia Pacific,Furniture,Desks,380.84,1,0.05,30.0,21.51,7.0,3.7,2023,2023-02,2023Q1,7.88,Profitable
+TXN-10422,2024-01-03,CUST-214,Consumer,North America,Office Supplies,Storage,446.29,3,0.1,68.97,34.26,6.0,3.9,2024,2024-01,2024Q1,15.45,Profitable
+TXN-10423,2023-11-25,CUST-116,Consumer,Europe,Furniture,Bookcases,3228.7,7,0.15,-12.33,136.22,4.0,3.6,2023,2023-11,2023Q4,-0.38,Loss-Making
+TXN-10424,2023-07-29,CUST-116,Home Office,Latin America,Technology,Laptops,2057.23,4,0.0,548.69,87.94,5.0,2.4,2023,2023-07,2023Q3,26.67,Profitable
+TXN-10425,2023-07-30,CUST-208,Home Office,North America,Technology,Laptops,1193.39,3,0.0,343.95,55.73,9.0,3.7,2023,2023-07,2023Q3,28.82,Profitable
+TXN-10426,2024-06-13,CUST-181,Home Office,Europe,Office Supplies,Binders,949.76,12,0.05,174.35,50.88,4.0,4.3,2024,2024-06,2024Q2,18.36,Profitable
+TXN-10427,2023-09-12,CUST-134,Corporate,Europe,Furniture,Bookcases,582.64,1,0.2,-44.79,55.73,4.0,3.7,2023,2023-09,2023Q3,-7.69,Loss-Making
+TXN-10428,2023-11-07,CUST-167,Home Office,North America,Office Supplies,Binders,480.09,5,0.1,37.67,55.73,5.0,3.9,2023,2023-11,2023Q4,7.85,Profitable
+TXN-10429,2024-03-25,CUST-173,Corporate,Asia Pacific,Office Supplies,Binders,382.23,3,0.05,43.23,21.57,3.0,5.0,2024,2024-03,2024Q1,11.31,Profitable
+TXN-10430,2024-02-22,CUST-143,Corporate,Latin America,Furniture,Tables,1158.87,6,0.05,104.62,53.74,4.0,3.4,2024,2024-02,2024Q1,9.03,Profitable
+TXN-10431,2024-10-18,CUST-106,Consumer,Latin America,Technology,Monitors,1202.07,3,0.05,205.91,60.42,6.0,3.9,2024,2024-10,2024Q4,17.13,Profitable
+TXN-10432,2024-04-27,CUST-102,Consumer,North America,Office Supplies,Binders,708.25,12,0.05,110.94,35.16,2.0,4.4,2024,2024-04,2024Q2,15.66,Profitable
+TXN-10433,2023-08-29,CUST-198,Corporate,Middle East,Office Supplies,Paper,762.82,11,0.15,-11.38,55.73,4.0,4.7,2023,2023-08,2023Q3,-1.49,Loss-Making
+TXN-10434,2023-12-19,CUST-156,Corporate,Europe,Technology,Accessories,847.49,2,0.1,241.49,55.73,8.0,4.4,2023,2023-12,2023Q4,28.49,Profitable
+TXN-10435,2023-06-11,CUST-166,Consumer,North America,Furniture,Desks,3943.92,7,0.05,245.76,172.04,3.0,4.3,2023,2023-06,2023Q2,6.23,Profitable
+TXN-10436,2023-04-01,CUST-169,Consumer,Latin America,Furniture,Bookcases,2074.16,5,0.05,323.14,103.26,6.0,3.4,2023,2023-04,2023Q2,15.58,Profitable
+TXN-10437,2023-05-13,CUST-117,Corporate,North America,Furniture,Bookcases,1639.4,7,0.0,376.61,73.84,6.0,3.9,2023,2023-05,2023Q2,22.97,Profitable
+TXN-10438,2024-11-11,CUST-158,Home Office,Europe,Technology,Monitors,2422.07,3,0.0,805.81,114.31,5.0,2.9,2024,2024-11,2024Q4,33.27,Profitable
+TXN-10439,2024-07-12,CUST-152,Consumer,Europe,Office Supplies,Storage,1527.71,10,0.05,299.1,83.27,5.0,3.7,2024,2024-07,2024Q3,19.58,Profitable
+TXN-10440,2023-01-03,CUST-163,Consumer,Asia Pacific,Office Supplies,Binders,673.39,5,0.05,65.96,38.89,6.0,4.1,2023,2023-01,2023Q1,9.8,Profitable
+TXN-10441,2024-03-22,CUST-198,Corporate,North America,Office Supplies,Binders,262.37,3,0.0,73.51,32.66,5.0,4.9,2024,2024-03,2024Q1,28.02,Profitable
+TXN-10442,2024-02-19,CUST-109,Consumer,Europe,Office Supplies,Binders,175.47,1,0.3,-26.23,25.26,6.0,4.3,2024,2024-02,2024Q1,-14.95,Loss-Making
+TXN-10443,2023-12-12,CUST-125,Consumer,North America,Furniture,Chairs,258.59,3,0.15,-1.63,24.53,6.0,4.0,2023,2023-12,2023Q4,-0.63,Loss-Making
+TXN-10444,2024-11-08,CUST-189,Consumer,Europe,Office Supplies,Binders,73.07,1,0.1,5.26,11.77,6.0,4.3,2024,2024-11,2024Q4,7.2,Profitable
+TXN-10445,2023-09-21,CUST-157,Corporate,Asia Pacific,Furniture,Chairs,255.01,2,0.15,8.17,18.99,5.0,4.3,2023,2023-09,2023Q3,3.2,Profitable
+TXN-10446,2024-02-29,CUST-192,Consumer,North America,Furniture,Desks,599.13,1,0.0,104.05,40.89,6.0,4.8,2024,2024-02,2024Q1,17.37,Profitable
+TXN-10447,2023-08-08,CUST-171,Corporate,Asia Pacific,Technology,Monitors,895.98,2,0.0,288.96,60.09,5.0,3.1,2023,2023-08,2023Q3,32.25,Profitable
+TXN-10448,2024-11-24,CUST-224,Home Office,Europe,Furniture,Desks,233.62,2,0.15,5.44,15.47,6.0,4.1,2024,2024-11,2024Q4,2.33,Profitable
+TXN-10449,2024-01-03,CUST-164,Consumer,Europe,Technology,Laptops,2276.35,3,0.1,303.45,105.94,3.0,4.3,2024,2024-01,2024Q1,13.33,Profitable
+TXN-10450,2024-06-23,CUST-115,Corporate,North America,Office Supplies,Binders,1405.42,11,0.15,15.61,71.08,1.0,3.9,2024,2024-06,2024Q2,1.11,Profitable
+TXN-10451,2023-02-18,CUST-125,Consumer,Middle East,Technology,Accessories,1308.75,4,0.05,223.51,67.77,5.0,3.3,2023,2023-02,2023Q1,17.08,Profitable
+TXN-10452,2023-11-06,CUST-135,Consumer,North America,Furniture,Chairs,407.27,3,0.0,72.17,34.16,4.0,4.7,2023,2023-11,2023Q4,17.72,Profitable
+TXN-10453,2024-11-11,CUST-245,Corporate,Asia Pacific,Furniture,Bookcases,445.94,5,0.0,101.96,34.23,4.0,4.3,2024,2024-11,2024Q4,22.86,Profitable
+TXN-10454,2023-08-26,CUST-241,Home Office,Middle East,Furniture,Bookcases,1082.52,2,0.0,147.31,63.91,4.0,4.5,2023,2023-08,2023Q3,13.61,Profitable
+TXN-10455,2023-05-20,CUST-128,Consumer,Europe,Technology,Laptops,506.52,2,0.05,8.13,55.73,9.0,3.3,2023,2023-05,2023Q2,1.61,Profitable
+TXN-10456,2024-01-25,CUST-219,Corporate,Asia Pacific,Technology,Smartphones,1213.61,4,0.2,-12.42,72.25,6.0,3.9,2024,2024-01,2024Q1,-1.02,Loss-Making
+TXN-10457,2024-06-15,CUST-157,Consumer,Latin America,Technology,Accessories,3384.01,4,0.0,964.07,152.96,5.0,4.0,2024,2024-06,2024Q2,28.49,Profitable
+TXN-10458,2024-08-01,CUST-129,Consumer,Asia Pacific,Technology,Laptops,485.63,2,0.05,103.5,32.8,8.0,3.8,2024,2024-08,2024Q3,21.31,Profitable
+TXN-10459,2023-10-27,CUST-154,Consumer,North America,Technology,Monitors,1105.59,4,0.15,66.2,58.89,2.0,4.2,2023,2023-10,2023Q4,5.99,Profitable
+TXN-10460,2024-11-13,CUST-226,Consumer,Asia Pacific,Technology,Smartphones,2284.05,3,0.3,-254.02,55.73,4.0,4.8,2024,2024-11,2024Q4,-11.12,Loss-Making
+TXN-10461,2023-07-07,CUST-148,Home Office,Europe,Furniture,Bookcases,1106.63,2,0.0,180.09,53.5,5.0,3.3,2023,2023-07,2023Q3,16.27,Profitable
+TXN-10462,2023-09-21,CUST-197,Consumer,Middle East,Office Supplies,Storage,1370.78,11,0.15,133.54,62.71,2.0,5.0,2023,2023-09,2023Q3,9.74,Profitable
+TXN-10463,2024-11-12,CUST-132,Consumer,Asia Pacific,Technology,Accessories,2208.19,4,0.05,404.06,104.89,4.0,5.0,2024,2024-11,2024Q4,18.3,Profitable
+TXN-10464,2024-02-16,CUST-206,Consumer,Europe,Technology,Smartphones,5536.57,5,0.3,-272.63,236.07,10.0,3.9,2024,2024-02,2024Q1,-4.92,Loss-Making
+TXN-10465,2024-01-04,CUST-233,Home Office,Europe,Office Supplies,Binders,1604.22,12,0.0,223.25,87.47,4.0,4.2,2024,2024-01,2024Q1,13.92,Profitable
+TXN-10466,2024-10-13,CUST-198,Corporate,Latin America,Furniture,Tables,657.78,5,0.05,74.54,34.94,4.0,3.9,2024,2024-10,2024Q4,11.33,Profitable
+TXN-10467,2023-02-21,CUST-229,Home Office,Middle East,Office Supplies,Binders,1003.5,10,0.3,-202.45,56.86,6.0,4.1,2023,2023-02,2023Q1,-20.17,Loss-Making
+TXN-10468,2024-10-12,CUST-220,Corporate,Asia Pacific,Furniture,Bookcases,1178.37,4,0.0,149.94,58.75,7.0,3.2,2024,2024-10,2024Q4,12.72,Profitable
+TXN-10469,2024-05-17,CUST-157,Consumer,North America,Technology,Monitors,367.14,1,0.0,79.46,19.83,2.0,4.7,2024,2024-05,2024Q2,21.64,Profitable
+TXN-10470,2024-06-24,CUST-177,Corporate,North America,Technology,Smartphones,474.36,1,0.1,88.39,26.65,5.0,3.1,2024,2024-06,2024Q2,18.63,Profitable
+TXN-10471,2024-07-09,CUST-199,Consumer,Asia Pacific,Furniture,Desks,2267.91,4,0.15,24.91,115.08,5.0,4.3,2024,2024-07,2024Q3,1.1,Profitable
+TXN-10472,2024-11-03,CUST-193,Consumer,Middle East,Furniture,Bookcases,308.78,2,0.1,-1.35,17.64,5.0,3.5,2024,2024-11,2024Q4,-0.44,Loss-Making
+TXN-10473,2023-02-27,CUST-232,Home Office,Latin America,Office Supplies,Storage,53.83,2,0.0,9.9,13.62,6.0,3.9,2023,2023-02,2023Q1,18.39,Profitable
+TXN-10474,2023-01-13,CUST-246,Corporate,North America,Office Supplies,Appliances,281.64,2,0.1,46.77,21.33,6.0,4.1,2023,2023-01,2023Q1,16.61,Profitable
+TXN-10475,2024-04-12,CUST-168,Consumer,Asia Pacific,Technology,Smartphones,1705.46,2,0.0,466.64,82.17,5.0,4.2,2024,2024-04,2024Q2,27.36,Profitable
+TXN-10476,2024-06-10,CUST-135,Consumer,North America,Technology,Smartphones,1067.36,1,0.05,240.7,56.05,2.0,4.0,2024,2024-06,2024Q2,22.55,Profitable
+TXN-10477,2024-06-24,CUST-113,Corporate,North America,Technology,Accessories,689.19,1,0.05,237.08,48.5,6.0,4.6,2024,2024-06,2024Q2,34.4,Profitable
+TXN-10478,2024-03-21,CUST-132,Consumer,Europe,Technology,Laptops,2737.09,3,0.0,689.21,130.36,1.0,4.0,2024,2024-03,2024Q1,25.18,Profitable
+TXN-10479,2023-07-21,CUST-187,Home Office,North America,Technology,Laptops,619.72,1,0.0,188.59,40.82,1.0,3.9,2023,2023-07,2023Q3,30.43,Profitable
+TXN-10480,2024-11-20,CUST-116,Consumer,Europe,Technology,Laptops,1465.15,4,0.1,84.69,68.36,5.0,4.1,2024,2024-11,2024Q4,5.78,Profitable
+TXN-10481,2024-07-20,CUST-100,Home Office,Latin America,Furniture,Chairs,3139.93,6,0.1,260.44,139.17,4.0,3.9,2024,2024-07,2024Q3,8.29,Profitable
+TXN-10482,2023-09-30,CUST-241,Consumer,North America,Technology,Laptops,2287.32,3,0.05,405.08,114.96,1.0,4.4,2023,2023-09,2023Q3,17.71,Profitable
+TXN-10483,2023-05-17,CUST-163,Consumer,Asia Pacific,Furniture,Desks,417.29,3,0.05,52.41,33.75,5.0,3.5,2023,2023-05,2023Q2,12.56,Profitable
+TXN-10484,2024-06-10,CUST-200,Consumer,Latin America,Technology,Monitors,675.72,4,0.05,160.16,50.69,7.0,4.1,2024,2024-06,2024Q2,23.7,Profitable
+TXN-10485,2024-05-18,CUST-222,Corporate,North America,Office Supplies,Paper,597.14,6,0.05,66.5,43.38,6.0,5.0,2024,2024-05,2024Q2,11.14,Profitable
+TXN-10486,2023-01-21,CUST-237,Corporate,North America,Office Supplies,Appliances,334.65,2,0.1,34.47,36.16,4.0,3.4,2023,2023-01,2023Q1,10.3,Profitable
+TXN-10487,2024-09-24,CUST-214,Corporate,Asia Pacific,Technology,Monitors,807.13,1,0.15,204.88,48.52,7.0,3.4,2024,2024-09,2024Q3,25.38,Profitable
+TXN-10488,2024-02-03,CUST-180,Consumer,North America,Furniture,Desks,2984.42,6,0.05,284.51,126.17,4.0,3.8,2024,2024-02,2024Q1,9.53,Profitable
+TXN-10489,2023-10-07,CUST-201,Corporate,Middle East,Furniture,Desks,306.89,2,0.15,-11.84,35.68,8.0,3.2,2023,2023-10,2023Q4,-3.86,Loss-Making
+TXN-10490,2024-08-27,CUST-141,Consumer,North America,Furniture,Tables,2607.17,6,0.0,502.45,117.31,7.0,3.3,2024,2024-08,2024Q3,19.27,Profitable
+TXN-10491,2023-11-01,CUST-197,Consumer,Europe,Technology,Laptops,3878.41,4,0.15,292.39,55.73,4.0,3.9,2023,2023-11,2023Q4,7.54,Profitable
+TXN-10492,2024-10-29,CUST-166,Corporate,Europe,Office Supplies,Binders,1334.25,11,0.05,65.11,66.18,2.0,3.9,2024,2024-10,2024Q4,4.88,Profitable
+TXN-10493,2023-10-17,CUST-205,Corporate,Europe,Furniture,Chairs,333.46,2,0.0,62.04,36.18,3.0,3.3,2023,2023-10,2023Q4,18.6,Profitable
+TXN-10494,2023-03-15,CUST-167,Corporate,Asia Pacific,Furniture,Bookcases,1190.38,2,0.05,71.04,63.01,4.0,3.0,2023,2023-03,2023Q1,5.97,Profitable
+TXN-10495,2024-03-07,CUST-101,Consumer,Latin America,Technology,Monitors,1640.27,2,0.2,72.4,82.43,3.0,3.1,2024,2024-03,2024Q1,4.41,Profitable
+TXN-10496,2024-03-19,CUST-196,Home Office,North America,Office Supplies,Binders,98.97,1,0.05,13.79,13.11,7.0,3.9,2024,2024-03,2024Q1,13.93,Profitable
+TXN-10497,2024-07-22,CUST-141,Consumer,North America,Furniture,Bookcases,2719.76,6,0.15,-44.41,115.46,6.0,3.1,2024,2024-07,2024Q3,-1.63,Loss-Making
+TXN-10498,2024-10-12,CUST-107,Consumer,Asia Pacific,Technology,Monitors,1845.85,3,0.05,620.14,86.09,7.0,4.0,2024,2024-10,2024Q4,33.6,Profitable
+TXN-10499,2023-06-10,CUST-209,Corporate,North America,Technology,Monitors,1770.93,5,0.1,263.78,88.2,5.0,5.0,2023,2023-06,2023Q2,14.89,Profitable
+TXN-10500,2023-08-27,CUST-145,Consumer,Asia Pacific,Technology,Accessories,640.02,1,0.0,199.26,50.18,2.0,3.6,2023,2023-08,2023Q3,31.13,Profitable
+TXN-10501,2023-02-22,CUST-155,Consumer,North America,Furniture,Desks,1277.12,3,0.1,143.58,64.44,5.0,3.7,2023,2023-02,2023Q1,11.24,Profitable
+TXN-10502,2024-03-15,CUST-157,Corporate,North America,Furniture,Tables,1101.66,7,0.2,-84.09,68.43,1.0,5.0,2024,2024-03,2024Q1,-7.63,Loss-Making
+TXN-10503,2023-11-29,CUST-218,Consumer,Europe,Technology,Laptops,1621.79,2,0.1,175.8,79.95,4.0,4.3,2023,2023-11,2023Q4,10.84,Profitable
+TXN-10504,2023-01-23,CUST-211,Corporate,Europe,Office Supplies,Storage,1515.56,10,0.2,44.61,77.63,4.0,4.0,2023,2023-01,2023Q1,2.94,Profitable
+TXN-10505,2023-04-09,CUST-146,Consumer,Asia Pacific,Furniture,Chairs,1528.63,7,0.1,78.69,81.15,5.0,3.9,2023,2023-04,2023Q2,5.15,Profitable
+TXN-10506,2023-05-16,CUST-205,Consumer,Europe,Office Supplies,Paper,159.1,1,0.1,1.58,21.82,4.0,3.7,2023,2023-05,2023Q2,0.99,Profitable
+TXN-10507,2024-09-08,CUST-199,Consumer,Europe,Office Supplies,Storage,250.09,7,0.05,49.31,30.24,4.0,4.1,2024,2024-09,2024Q3,19.72,Profitable
+TXN-10508,2024-03-02,CUST-215,Consumer,North America,Furniture,Desks,459.67,1,0.0,82.81,35.2,5.0,3.9,2024,2024-03,2024Q1,18.02,Profitable
+TXN-10509,2024-11-26,CUST-220,Corporate,Asia Pacific,Furniture,Chairs,553.82,2,0.0,51.69,27.57,5.0,4.5,2024,2024-11,2024Q4,9.33,Profitable
+TXN-10510,2023-11-27,CUST-217,Consumer,North America,Furniture,Desks,211.58,2,0.05,49.98,55.73,2.0,5.0,2023,2023-11,2023Q4,23.62,Profitable
+TXN-10511,2023-07-31,CUST-212,Consumer,Asia Pacific,Office Supplies,Paper,190.63,2,0.15,-4.88,31.56,3.0,3.4,2023,2023-07,2023Q3,-2.56,Loss-Making
+TXN-10512,2023-09-24,CUST-201,Corporate,Europe,Furniture,Tables,2093.45,6,0.1,200.89,103.29,2.0,5.0,2023,2023-09,2023Q3,9.6,Profitable
+TXN-10513,2023-11-16,CUST-182,Home Office,North America,Technology,Monitors,552.79,1,0.0,159.5,31.88,4.0,3.2,2023,2023-11,2023Q4,28.85,Profitable
+TXN-10514,2024-09-19,CUST-123,Consumer,North America,Furniture,Chairs,184.61,1,0.3,-52.64,55.73,5.0,3.7,2024,2024-09,2024Q3,-28.51,Loss-Making
+TXN-10515,2024-03-27,CUST-240,Home Office,Asia Pacific,Technology,Monitors,2135.63,2,0.15,44.61,107.33,5.0,3.6,2024,2024-03,2024Q1,2.09,Profitable
+TXN-10516,2023-01-29,CUST-115,Corporate,Latin America,Office Supplies,Appliances,916.89,6,0.05,121.12,58.84,4.0,3.7,2023,2023-01,2023Q1,13.21,Profitable
+TXN-10517,2024-07-26,CUST-125,Consumer,North America,Furniture,Chairs,223.8,2,0.1,19.23,33.3,3.0,4.0,2024,2024-07,2024Q3,8.59,Profitable
+TXN-10518,2023-06-02,CUST-226,Corporate,North America,Office Supplies,Binders,911.65,13,0.05,65.88,47.36,5.0,2.6,2023,2023-06,2023Q2,7.23,Profitable
+TXN-10519,2024-08-27,CUST-152,Corporate,Asia Pacific,Furniture,Desks,642.07,4,0.15,10.53,37.51,3.0,4.2,2024,2024-08,2024Q3,1.64,Profitable
+TXN-10520,2023-06-10,CUST-113,Consumer,Asia Pacific,Office Supplies,Paper,667.23,4,0.05,160.83,50.2,9.0,3.6,2023,2023-06,2023Q2,24.1,Profitable
+TXN-10521,2023-03-07,CUST-178,Home Office,Europe,Furniture,Chairs,324.76,1,0.0,46.46,21.53,2.0,4.7,2023,2023-03,2023Q1,14.31,Profitable
+TXN-10522,2024-01-04,CUST-193,Consumer,Latin America,Technology,Monitors,1116.79,1,0.05,330.92,60.69,1.0,5.0,2024,2024-01,2024Q1,29.63,Profitable
+TXN-10523,2023-11-26,CUST-206,Home Office,Latin America,Office Supplies,Binders,1584.74,10,0.1,171.41,79.0,4.0,4.6,2023,2023-11,2023Q4,10.82,Profitable
+TXN-10524,2023-03-20,CUST-189,Consumer,North America,Furniture,Desks,664.48,2,0.15,57.79,51.03,5.0,3.8,2023,2023-03,2023Q1,8.7,Profitable
+TXN-10525,2023-09-25,CUST-138,Consumer,Latin America,Furniture,Chairs,705.66,2,0.0,205.81,38.34,3.0,5.0,2023,2023-09,2023Q3,29.17,Profitable
+TXN-10526,2023-09-28,CUST-102,Corporate,Asia Pacific,Technology,Accessories,2324.51,4,0.1,268.95,101.77,4.0,4.6,2023,2023-09,2023Q3,11.57,Profitable
+TXN-10527,2024-08-16,CUST-215,Consumer,Europe,Furniture,Bookcases,1263.72,6,0.0,254.97,62.73,8.0,3.4,2024,2024-08,2024Q3,20.18,Profitable
+TXN-10528,2024-07-26,CUST-248,Corporate,North America,Office Supplies,Paper,2041.12,14,0.0,573.6,102.8,2.0,4.6,2024,2024-07,2024Q3,28.1,Profitable
+TXN-10529,2024-06-21,CUST-179,Consumer,Latin America,Office Supplies,Binders,330.23,5,0.05,26.37,31.84,3.0,4.4,2024,2024-06,2024Q2,7.99,Profitable
+TXN-10530,2024-03-06,CUST-141,Home Office,Europe,Office Supplies,Binders,964.77,13,0.15,10.06,55.73,8.0,4.0,2024,2024-03,2024Q1,1.04,Profitable
+TXN-10531,2023-11-04,CUST-190,Consumer,Europe,Office Supplies,Storage,177.25,3,0.1,24.5,28.56,3.0,3.8,2023,2023-11,2023Q4,13.82,Profitable
+TXN-10532,2023-02-17,CUST-225,Consumer,Europe,Furniture,Bookcases,357.82,3,0.1,40.83,55.73,7.0,4.0,2023,2023-02,2023Q1,11.41,Profitable
+TXN-10533,2023-11-24,CUST-224,Home Office,Latin America,Furniture,Desks,171.45,2,0.0,32.78,30.73,2.0,4.2,2023,2023-11,2023Q4,19.12,Profitable
+TXN-10534,2024-09-28,CUST-237,Home Office,Asia Pacific,Technology,Accessories,5998.7,5,0.0,1390.12,256.11,3.0,3.8,2024,2024-09,2024Q3,23.17,Profitable
+TXN-10535,2023-08-24,CUST-124,Consumer,North America,Office Supplies,Storage,62.33,1,0.1,4.21,26.94,5.0,5.0,2023,2023-08,2023Q3,6.75,Profitable
+TXN-10536,2023-06-13,CUST-178,Consumer,North America,Furniture,Tables,2464.65,6,0.1,349.69,119.72,6.0,2.6,2023,2023-06,2023Q2,14.19,Profitable
+TXN-10537,2024-11-09,CUST-100,Consumer,Europe,Technology,Laptops,570.03,1,0.2,28.33,36.01,7.0,3.2,2024,2024-11,2024Q4,4.97,Profitable
+TXN-10538,2023-11-29,CUST-100,Corporate,North America,Technology,Accessories,1435.46,3,0.0,376.0,64.39,8.0,4.5,2023,2023-11,2023Q4,26.19,Profitable
+TXN-10539,2023-04-09,CUST-160,Consumer,Asia Pacific,Office Supplies,Paper,1963.05,13,0.0,324.27,88.23,4.0,3.8,2023,2023-04,2023Q2,16.52,Profitable
+TXN-10540,2024-04-02,CUST-133,Home Office,Middle East,Technology,Smartphones,425.84,2,0.0,158.7,41.28,6.0,3.5,2024,2024-04,2024Q2,37.27,Profitable
+TXN-10541,2024-06-10,CUST-152,Consumer,Middle East,Technology,Accessories,1604.91,3,0.1,310.24,81.02,1.0,4.8,2024,2024-06,2024Q2,19.33,Profitable
+TXN-10542,2023-07-20,CUST-209,Consumer,Europe,Furniture,Chairs,1154.61,4,0.0,257.62,69.81,5.0,4.0,2023,2023-07,2023Q3,22.31,Profitable
+TXN-10543,2024-04-21,CUST-174,Corporate,Middle East,Furniture,Bookcases,704.35,6,0.2,-62.27,37.19,6.0,3.1,2024,2024-04,2024Q2,-8.84,Loss-Making
+TXN-10544,2023-05-24,CUST-172,Home Office,Europe,Technology,Laptops,1006.25,2,0.15,158.04,53.94,5.0,3.6,2023,2023-05,2023Q2,15.71,Profitable
+TXN-10545,2024-11-10,CUST-221,Consumer,Asia Pacific,Technology,Accessories,1424.89,2,0.0,394.58,75.18,7.0,1.5,2024,2024-11,2024Q4,27.69,Profitable
+TXN-10546,2023-01-20,CUST-113,Consumer,Latin America,Office Supplies,Paper,294.51,2,0.05,68.59,21.37,2.0,4.6,2023,2023-01,2023Q1,23.29,Profitable
+TXN-10547,2024-04-09,CUST-244,Home Office,Europe,Office Supplies,Appliances,1939.8,11,0.2,-158.62,97.69,8.0,3.9,2024,2024-04,2024Q2,-8.18,Loss-Making
+TXN-10548,2023-02-16,CUST-193,Home Office,North America,Technology,Monitors,3215.22,3,0.0,1224.31,141.67,7.0,4.4,2023,2023-02,2023Q1,38.08,Profitable
+TXN-10549,2024-02-14,CUST-201,Corporate,Europe,Technology,Monitors,5725.02,5,0.0,1041.06,249.14,7.0,4.3,2024,2024-02,2024Q1,18.18,Profitable
+TXN-10550,2023-05-22,CUST-224,Consumer,North America,Technology,Monitors,1466.64,5,0.1,113.27,83.13,3.0,4.5,2023,2023-05,2023Q2,7.72,Profitable
+TXN-10551,2023-02-12,CUST-107,Consumer,Europe,Office Supplies,Paper,521.13,5,0.0,119.03,32.23,1.0,4.0,2023,2023-02,2023Q1,22.84,Profitable
+TXN-10552,2024-08-28,CUST-144,Corporate,Europe,Technology,Smartphones,755.92,1,0.05,205.27,43.96,6.0,4.2,2024,2024-08,2024Q3,27.15,Profitable
+TXN-10553,2023-03-29,CUST-156,Corporate,Europe,Office Supplies,Storage,305.54,2,0.05,41.16,34.31,7.0,3.3,2023,2023-03,2023Q1,13.47,Profitable
+TXN-10554,2023-05-11,CUST-201,Consumer,Latin America,Furniture,Desks,554.02,1,0.15,31.01,31.89,2.0,5.0,2023,2023-05,2023Q2,5.6,Profitable
+TXN-10555,2023-05-13,CUST-170,Corporate,Europe,Technology,Accessories,601.01,4,0.1,107.11,43.22,2.0,3.9,2023,2023-05,2023Q2,17.82,Profitable
+TXN-10556,2024-09-03,CUST-245,Home Office,Asia Pacific,Furniture,Chairs,478.71,4,0.3,-77.97,31.82,5.0,3.2,2024,2024-09,2024Q3,-16.29,Loss-Making
+TXN-10557,2024-06-05,CUST-199,Corporate,Europe,Furniture,Tables,3340.92,6,0.05,740.99,154.32,5.0,5.0,2024,2024-06,2024Q2,22.18,Profitable
+TXN-10558,2023-05-06,CUST-149,Home Office,Europe,Office Supplies,Storage,146.22,1,0.05,14.76,28.41,6.0,3.8,2023,2023-05,2023Q2,10.09,Profitable
+TXN-10559,2023-10-06,CUST-108,Consumer,North America,Office Supplies,Paper,1067.25,10,0.2,-19.66,61.23,6.0,3.5,2023,2023-10,2023Q4,-1.84,Loss-Making
+TXN-10560,2023-07-02,CUST-242,Consumer,Europe,Technology,Accessories,2791.32,4,0.0,828.65,55.73,6.0,3.4,2023,2023-07,2023Q3,29.69,Profitable
+TXN-10561,2023-11-20,CUST-227,Home Office,Latin America,Furniture,Bookcases,1018.07,4,0.05,233.57,46.09,4.0,4.8,2023,2023-11,2023Q4,22.94,Profitable
+TXN-10562,2023-01-15,CUST-109,Consumer,North America,Office Supplies,Appliances,1075.58,12,0.0,319.46,54.43,5.0,4.6,2023,2023-01,2023Q1,29.7,Profitable
+TXN-10563,2024-08-04,CUST-203,Consumer,Middle East,Office Supplies,Paper,407.23,7,0.0,99.49,29.61,4.0,4.2,2024,2024-08,2024Q3,24.43,Profitable
+TXN-10564,2023-10-26,CUST-151,Corporate,North America,Technology,Accessories,3508.81,4,0.0,1021.17,160.81,8.0,3.6,2023,2023-10,2023Q4,29.1,Profitable
+TXN-10565,2024-03-10,CUST-115,Consumer,Europe,Technology,Smartphones,893.6,2,0.1,213.73,40.85,5.0,4.3,2024,2024-03,2024Q1,23.92,Profitable
+TXN-10566,2023-12-17,CUST-133,Home Office,Asia Pacific,Office Supplies,Paper,492.17,5,0.1,78.23,40.09,4.0,4.3,2023,2023-12,2023Q4,15.89,Profitable
+TXN-10567,2024-08-12,CUST-246,Corporate,Europe,Technology,Laptops,1847.83,2,0.15,-82.71,91.13,4.0,3.3,2024,2024-08,2024Q3,-4.48,Loss-Making
+TXN-10568,2024-08-12,CUST-191,Consumer,Latin America,Office Supplies,Binders,851.7,11,0.05,149.96,41.09,5.0,4.1,2024,2024-08,2024Q3,17.61,Profitable
+TXN-10569,2023-03-23,CUST-199,Corporate,North America,Furniture,Chairs,974.79,4,0.0,183.43,51.59,6.0,5.0,2023,2023-03,2023Q1,18.82,Profitable
+TXN-10570,2023-04-09,CUST-126,Consumer,Europe,Technology,Accessories,4323.79,4,0.0,1220.61,193.27,3.0,3.8,2023,2023-04,2023Q2,28.23,Profitable
+TXN-10571,2024-10-11,CUST-201,Consumer,Middle East,Technology,Accessories,1831.63,3,0.05,383.63,81.68,7.0,3.8,2024,2024-10,2024Q4,20.94,Profitable
+TXN-10572,2024-07-03,CUST-199,Consumer,North America,Technology,Accessories,1107.87,1,0.3,-185.37,58.09,5.0,3.9,2024,2024-07,2024Q3,-16.73,Loss-Making
+TXN-10573,2023-08-09,CUST-172,Corporate,Europe,Technology,Accessories,798.88,5,0.15,104.09,44.31,4.0,4.2,2023,2023-08,2023Q3,13.03,Profitable
+TXN-10574,2024-03-17,CUST-242,Home Office,Asia Pacific,Technology,Monitors,2125.59,3,0.15,128.2,91.14,10.0,2.4,2024,2024-03,2024Q1,6.03,Profitable
+TXN-10575,2023-03-06,CUST-219,Consumer,Europe,Office Supplies,Paper,1641.52,10,0.05,208.47,87.0,7.0,2.5,2023,2023-03,2023Q1,12.7,Profitable
+TXN-10576,2024-11-17,CUST-190,Consumer,Europe,Technology,Laptops,564.92,2,0.0,132.69,28.19,5.0,3.5,2024,2024-11,2024Q4,23.49,Profitable
+TXN-10577,2023-03-01,CUST-240,Corporate,Asia Pacific,Furniture,Desks,537.49,4,0.1,32.8,37.4,2.0,3.9,2023,2023-03,2023Q1,6.1,Profitable
+TXN-10578,2024-07-30,CUST-111,Corporate,North America,Technology,Laptops,1649.83,2,0.3,-136.58,74.16,1.0,4.0,2024,2024-07,2024Q3,-8.28,Loss-Making
+TXN-10579,2023-01-02,CUST-172,Consumer,Europe,Technology,Laptops,3413.87,4,0.2,48.02,157.34,6.0,2.5,2023,2023-01,2023Q1,1.41,Profitable
+TXN-10580,2023-09-04,CUST-247,Consumer,Middle East,Technology,Smartphones,275.92,1,0.0,80.81,26.68,8.0,3.9,2023,2023-09,2023Q3,29.29,Profitable
+TXN-10581,2024-08-28,CUST-150,Consumer,North America,Office Supplies,Binders,280.32,9,0.05,79.74,23.21,5.0,3.1,2024,2024-08,2024Q3,28.45,Profitable
+TXN-10582,2024-04-30,CUST-249,Corporate,Asia Pacific,Furniture,Desks,407.78,4,0.0,69.15,41.01,5.0,3.5,2024,2024-04,2024Q2,16.96,Profitable
+TXN-10583,2023-03-22,CUST-249,Corporate,North America,Technology,Monitors,3588.21,5,0.0,877.08,165.64,5.0,3.2,2023,2023-03,2023Q1,24.44,Profitable
+TXN-10584,2024-01-14,CUST-101,Consumer,North America,Furniture,Chairs,1000.3,7,0.0,181.86,52.27,6.0,3.0,2024,2024-01,2024Q1,18.18,Profitable
+TXN-10585,2024-07-19,CUST-203,Corporate,Latin America,Furniture,Desks,249.22,1,0.05,-15.24,29.4,4.0,4.9,2024,2024-07,2024Q3,-6.12,Loss-Making
+TXN-10586,2024-09-10,CUST-118,Consumer,North America,Furniture,Chairs,798.79,7,0.0,225.97,46.33,10.0,3.6,2024,2024-09,2024Q3,28.29,Profitable
+TXN-10587,2023-02-28,CUST-102,Home Office,North America,Furniture,Desks,1527.82,5,0.0,270.47,55.73,7.0,3.1,2023,2023-02,2023Q1,17.7,Profitable
+TXN-10588,2023-10-27,CUST-109,Corporate,Europe,Technology,Monitors,1759.69,3,0.1,231.8,85.93,5.0,4.3,2023,2023-10,2023Q4,13.17,Profitable
+TXN-10589,2023-05-09,CUST-134,Consumer,Europe,Office Supplies,Storage,814.82,5,0.15,36.95,46.61,5.0,4.3,2023,2023-05,2023Q2,4.53,Profitable
+TXN-10590,2023-08-21,CUST-120,Home Office,North America,Office Supplies,Paper,473.59,8,0.05,86.56,25.82,4.0,4.1,2023,2023-08,2023Q3,18.28,Profitable
+TXN-10591,2024-11-16,CUST-121,Consumer,Latin America,Technology,Monitors,735.3,1,0.15,92.51,40.24,6.0,2.9,2024,2024-11,2024Q4,12.58,Profitable
+TXN-10592,2023-01-31,CUST-211,Consumer,Europe,Furniture,Desks,1814.88,5,0.05,120.15,84.45,4.0,3.2,2023,2023-01,2023Q1,6.62,Profitable
+TXN-10593,2024-08-21,CUST-208,Consumer,Asia Pacific,Furniture,Chairs,2890.36,5,0.15,-33.95,127.35,3.0,4.8,2024,2024-08,2024Q3,-1.17,Loss-Making
+TXN-10594,2023-11-08,CUST-152,Consumer,Latin America,Technology,Monitors,2300.41,4,0.15,254.13,99.52,5.0,3.1,2023,2023-11,2023Q4,11.05,Profitable
+TXN-10595,2023-02-08,CUST-153,Home Office,Europe,Technology,Monitors,2390.52,2,0.1,314.76,105.41,6.0,3.9,2023,2023-02,2023Q1,13.17,Profitable
+TXN-10596,2024-11-21,CUST-115,Corporate,Europe,Furniture,Chairs,222.5,1,0.1,-12.39,19.09,5.0,3.9,2024,2024-11,2024Q4,-5.57,Loss-Making
+TXN-10597,2024-02-20,CUST-184,Corporate,Europe,Furniture,Chairs,232.06,1,0.0,43.36,17.62,5.0,4.4,2024,2024-02,2024Q1,18.68,Profitable
+TXN-10598,2024-01-22,CUST-186,Home Office,Europe,Furniture,Tables,1779.81,5,0.05,166.62,79.97,11.0,4.1,2024,2024-01,2024Q1,9.36,Profitable
+TXN-10599,2024-04-16,CUST-209,Corporate,North America,Office Supplies,Binders,877.55,11,0.2,-22.32,50.95,4.0,4.2,2024,2024-04,2024Q2,-2.54,Loss-Making
+TXN-10600,2023-07-11,CUST-163,Consumer,Europe,Office Supplies,Appliances,119.02,1,0.1,8.1,17.65,8.0,3.9,2023,2023-07,2023Q3,6.81,Profitable
+TXN-10601,2023-01-08,CUST-245,Home Office,Asia Pacific,Furniture,Chairs,1550.4,3,0.15,-36.83,71.64,7.0,3.1,2023,2023-01,2023Q1,-2.38,Loss-Making
+TXN-10602,2023-12-04,CUST-216,Consumer,Latin America,Office Supplies,Binders,276.02,6,0.15,25.93,28.09,6.0,3.6,2023,2023-12,2023Q4,9.39,Profitable
+TXN-10603,2023-06-09,CUST-137,Consumer,North America,Furniture,Tables,1401.29,3,0.05,182.14,64.2,7.0,3.8,2023,2023-06,2023Q2,13.0,Profitable
+TXN-10604,2024-07-15,CUST-236,Consumer,Latin America,Office Supplies,Appliances,174.06,8,0.0,55.32,31.63,4.0,4.0,2024,2024-07,2024Q3,31.78,Profitable
+TXN-10605,2024-08-28,CUST-153,Home Office,Middle East,Technology,Accessories,2129.14,5,0.15,121.29,99.84,5.0,4.6,2024,2024-08,2024Q3,5.7,Profitable
+TXN-10606,2023-06-27,CUST-222,Consumer,Latin America,Office Supplies,Storage,231.63,5,0.1,31.28,23.81,4.0,4.0,2023,2023-06,2023Q2,13.5,Profitable
+TXN-10607,2024-05-25,CUST-168,Consumer,North America,Furniture,Bookcases,828.51,2,0.15,60.43,41.63,4.0,3.9,2024,2024-05,2024Q2,7.29,Profitable
+TXN-10608,2024-06-05,CUST-196,Home Office,North America,Technology,Accessories,1324.27,4,0.1,233.79,67.62,5.0,3.7,2024,2024-06,2024Q2,17.65,Profitable
+TXN-10609,2023-11-27,CUST-159,Consumer,Latin America,Technology,Laptops,895.79,3,0.1,151.61,55.73,5.0,3.1,2023,2023-11,2023Q4,16.92,Profitable
+TXN-10610,2023-03-25,CUST-176,Home Office,Asia Pacific,Furniture,Desks,3089.17,7,0.0,757.21,139.65,5.0,5.0,2023,2023-03,2023Q1,24.51,Profitable
+TXN-10611,2023-08-11,CUST-108,Consumer,Europe,Technology,Smartphones,3804.79,5,0.0,914.43,169.99,5.0,3.8,2023,2023-08,2023Q3,24.03,Profitable
+TXN-10612,2023-09-14,CUST-139,Consumer,Europe,Office Supplies,Paper,339.47,11,0.1,23.72,27.83,3.0,4.3,2023,2023-09,2023Q3,6.99,Profitable
+TXN-10613,2024-03-31,CUST-236,Home Office,North America,Furniture,Chairs,1045.65,3,0.1,72.16,50.1,5.0,3.4,2024,2024-03,2024Q1,6.9,Profitable
+TXN-10614,2024-03-09,CUST-124,Consumer,North America,Office Supplies,Appliances,370.05,9,0.15,34.47,37.59,10.0,4.1,2024,2024-03,2024Q1,9.31,Profitable
+TXN-10615,2023-06-23,CUST-188,Home Office,Latin America,Technology,Accessories,1174.99,5,0.05,314.32,64.49,5.0,3.9,2023,2023-06,2023Q2,26.75,Profitable
+TXN-10616,2024-03-16,CUST-112,Corporate,Europe,Office Supplies,Storage,321.3,5,0.0,47.31,18.37,7.0,3.3,2024,2024-03,2024Q1,14.72,Profitable
+TXN-10617,2024-11-05,CUST-240,Home Office,Asia Pacific,Technology,Monitors,490.98,3,0.15,98.87,32.48,5.0,4.3,2024,2024-11,2024Q4,20.14,Profitable
+TXN-10618,2023-03-11,CUST-156,Consumer,North America,Technology,Monitors,1253.12,2,0.0,360.7,57.43,5.0,3.5,2023,2023-03,2023Q1,28.78,Profitable
+TXN-10619,2023-01-18,CUST-143,Home Office,North America,Furniture,Bookcases,133.77,1,0.05,23.61,22.84,1.0,3.7,2023,2023-01,2023Q1,17.65,Profitable
+TXN-10620,2023-07-10,CUST-117,Consumer,Europe,Office Supplies,Storage,1872.39,12,0.2,-18.39,86.61,3.0,3.9,2023,2023-07,2023Q3,-0.98,Loss-Making
+TXN-10621,2023-06-09,CUST-183,Consumer,North America,Office Supplies,Binders,372.63,3,0.1,19.92,37.29,8.0,2.5,2023,2023-06,2023Q2,5.35,Profitable
+TXN-10622,2024-11-05,CUST-142,Consumer,Latin America,Furniture,Bookcases,1061.08,2,0.0,294.6,47.72,7.0,3.0,2024,2024-11,2024Q4,27.76,Profitable
+TXN-10623,2023-09-28,CUST-159,Consumer,Europe,Furniture,Tables,292.1,1,0.2,-41.24,16.97,3.0,2.7,2023,2023-09,2023Q3,-14.12,Loss-Making
+TXN-10624,2023-12-30,CUST-213,Consumer,Europe,Technology,Monitors,965.31,1,0.0,339.77,55.83,2.0,3.8,2023,2023-12,2023Q4,35.2,Profitable
+TXN-10625,2023-09-01,CUST-233,Consumer,Europe,Furniture,Tables,1866.91,5,0.15,-44.48,86.01,2.0,3.3,2023,2023-09,2023Q3,-2.38,Loss-Making
+TXN-10626,2023-06-12,CUST-215,Corporate,Europe,Office Supplies,Paper,479.62,5,0.2,-17.03,35.73,3.0,3.4,2023,2023-06,2023Q2,-3.55,Loss-Making
+TXN-10627,2023-11-29,CUST-226,Consumer,Middle East,Technology,Laptops,4006.57,4,0.05,837.02,176.01,6.0,4.4,2023,2023-11,2023Q4,20.89,Profitable
+TXN-10628,2024-03-04,CUST-192,Consumer,Asia Pacific,Office Supplies,Appliances,148.37,7,0.2,-11.27,16.15,3.0,4.3,2024,2024-03,2024Q1,-7.6,Loss-Making
+TXN-10629,2023-05-22,CUST-199,Corporate,Europe,Technology,Smartphones,1852.09,3,0.05,240.46,88.59,7.0,4.7,2023,2023-05,2023Q2,12.98,Profitable
+TXN-10630,2023-04-15,CUST-244,Consumer,North America,Furniture,Desks,1472.03,3,0.0,165.96,82.89,5.0,3.4,2023,2023-04,2023Q2,11.27,Profitable
+TXN-10631,2024-07-03,CUST-230,Home Office,Latin America,Office Supplies,Binders,398.01,10,0.15,-14.88,40.56,6.0,4.3,2024,2024-07,2024Q3,-3.74,Loss-Making
+TXN-10632,2023-10-20,CUST-214,Consumer,North America,Technology,Accessories,311.44,1,0.05,70.91,17.83,6.0,3.4,2023,2023-10,2023Q4,22.77,Profitable
+TXN-10633,2023-07-16,CUST-190,Consumer,North America,Furniture,Chairs,1462.97,3,0.0,198.89,77.26,5.0,4.0,2023,2023-07,2023Q3,13.59,Profitable
+TXN-10634,2024-11-20,CUST-230,Consumer,Europe,Office Supplies,Appliances,272.69,2,0.1,37.72,17.82,5.0,4.4,2024,2024-11,2024Q4,13.83,Profitable
+TXN-10635,2024-03-15,CUST-147,Home Office,North America,Furniture,Desks,2065.97,4,0.15,55.38,95.67,1.0,4.8,2024,2024-03,2024Q1,2.68,Profitable
+TXN-10636,2024-05-16,CUST-237,Corporate,North America,Technology,Monitors,4957.1,5,0.05,936.4,218.19,6.0,4.2,2024,2024-05,2024Q2,18.89,Profitable
+TXN-10637,2024-04-10,CUST-120,Consumer,North America,Office Supplies,Paper,721.17,7,0.3,-116.54,35.86,8.0,3.6,2024,2024-04,2024Q2,-16.16,Loss-Making
+TXN-10638,2023-02-01,CUST-162,Corporate,Latin America,Furniture,Desks,876.32,5,0.05,97.93,51.09,2.0,3.9,2023,2023-02,2023Q1,11.18,Profitable
+TXN-10639,2024-09-29,CUST-120,Home Office,North America,Furniture,Chairs,2026.18,4,0.1,-79.22,100.7,2.0,3.9,2024,2024-09,2024Q3,-3.91,Loss-Making
+TXN-10640,2024-11-28,CUST-197,Corporate,Europe,Office Supplies,Storage,66.77,1,0.15,4.36,22.45,4.0,4.6,2024,2024-11,2024Q4,6.53,Profitable
+TXN-10641,2023-04-07,CUST-218,Corporate,North America,Office Supplies,Paper,305.92,4,0.1,31.04,35.34,5.0,5.0,2023,2023-04,2023Q2,10.15,Profitable
+TXN-10642,2023-11-28,CUST-241,Consumer,Middle East,Office Supplies,Paper,477.6,10,0.0,70.72,36.64,3.0,4.3,2023,2023-11,2023Q4,14.81,Profitable
+TXN-10643,2024-03-02,CUST-141,Corporate,Europe,Technology,Accessories,1435.2,3,0.0,270.28,74.99,5.0,4.1,2024,2024-03,2024Q1,18.83,Profitable
+TXN-10644,2024-02-18,CUST-222,Home Office,Latin America,Technology,Laptops,3727.43,5,0.05,668.33,169.91,4.0,3.4,2024,2024-02,2024Q1,17.93,Profitable
+TXN-10645,2023-09-10,CUST-108,Corporate,Europe,Office Supplies,Storage,393.25,3,0.0,121.62,23.02,5.0,4.6,2023,2023-09,2023Q3,30.93,Profitable
+TXN-10646,2024-01-02,CUST-188,Consumer,Asia Pacific,Technology,Accessories,3420.52,3,0.0,837.82,156.06,2.0,2.9,2024,2024-01,2024Q1,24.49,Profitable
+TXN-10647,2023-02-28,CUST-118,Consumer,Europe,Furniture,Bookcases,764.71,6,0.0,113.6,39.48,8.0,4.0,2023,2023-02,2023Q1,14.86,Profitable
+TXN-10648,2023-12-26,CUST-246,Consumer,Asia Pacific,Technology,Monitors,1073.8,3,0.0,329.0,49.85,3.0,3.7,2023,2023-12,2023Q4,30.64,Profitable
+TXN-10649,2024-08-05,CUST-116,Home Office,Europe,Technology,Monitors,583.88,2,0.05,148.31,34.69,2.0,3.2,2024,2024-08,2024Q3,25.4,Profitable
+TXN-10650,2023-08-04,CUST-179,Consumer,North America,Furniture,Desks,275.36,2,0.05,30.23,21.12,3.0,3.7,2023,2023-08,2023Q3,10.98,Profitable
+TXN-10651,2023-03-21,CUST-111,Consumer,Europe,Furniture,Desks,2944.5,5,0.1,140.74,124.73,5.0,3.7,2023,2023-03,2023Q1,4.78,Profitable
+TXN-10652,2024-06-20,CUST-158,Consumer,Europe,Furniture,Bookcases,1700.32,7,0.15,64.05,84.82,5.0,3.2,2024,2024-06,2024Q2,3.77,Profitable
+TXN-10653,2023-02-28,CUST-168,Consumer,North America,Technology,Smartphones,1722.42,2,0.05,484.63,78.22,2.0,4.6,2023,2023-02,2023Q1,28.14,Profitable
+TXN-10654,2024-11-22,CUST-223,Home Office,Asia Pacific,Technology,Monitors,1166.96,2,0.0,336.99,55.29,5.0,3.4,2024,2024-11,2024Q4,28.88,Profitable
+TXN-10655,2024-01-08,CUST-155,Consumer,Europe,Office Supplies,Binders,1497.85,10,0.1,247.55,78.83,1.0,3.9,2024,2024-01,2024Q1,16.53,Profitable
+TXN-10656,2023-01-29,CUST-192,Corporate,Asia Pacific,Furniture,Bookcases,766.89,5,0.0,126.31,42.39,6.0,2.6,2023,2023-01,2023Q1,16.47,Profitable
+TXN-10657,2023-05-19,CUST-224,Consumer,North America,Technology,Accessories,2478.07,4,0.1,468.22,116.48,5.0,3.7,2023,2023-05,2023Q2,18.89,Profitable
+TXN-10658,2024-09-09,CUST-236,Corporate,North America,Technology,Laptops,1083.58,3,0.0,307.09,56.71,1.0,5.0,2024,2024-09,2024Q3,28.34,Profitable
+TXN-10659,2024-08-16,CUST-240,Home Office,Middle East,Office Supplies,Binders,1738.5,11,0.05,336.33,85.41,2.0,3.4,2024,2024-08,2024Q3,19.35,Profitable
+TXN-10660,2024-03-12,CUST-179,Corporate,Europe,Office Supplies,Binders,826.92,6,0.05,160.51,40.61,1.0,5.0,2024,2024-03,2024Q1,19.41,Profitable
+TXN-10661,2023-09-17,CUST-171,Consumer,North America,Furniture,Desks,2028.88,4,0.0,427.9,88.12,5.0,4.2,2023,2023-09,2023Q3,21.09,Profitable
+TXN-10662,2023-04-26,CUST-172,Consumer,Asia Pacific,Office Supplies,Binders,307.59,5,0.05,48.11,27.86,7.0,4.4,2023,2023-04,2023Q2,15.64,Profitable
+TXN-10663,2023-12-14,CUST-191,Home Office,Europe,Technology,Laptops,608.89,1,0.1,41.4,32.77,7.0,4.0,2023,2023-12,2023Q4,6.8,Profitable
+TXN-10664,2023-03-13,CUST-117,Consumer,Europe,Technology,Laptops,1683.35,4,0.1,147.08,86.4,5.0,2.6,2023,2023-03,2023Q1,8.74,Profitable
+TXN-10665,2023-08-26,CUST-234,Corporate,Middle East,Office Supplies,Binders,1595.51,11,0.1,52.39,84.96,3.0,3.9,2023,2023-08,2023Q3,3.28,Profitable
+TXN-10666,2024-01-10,CUST-144,Home Office,Europe,Office Supplies,Paper,78.07,5,0.0,13.09,8.15,1.0,4.4,2024,2024-01,2024Q1,16.77,Profitable
+TXN-10667,2023-10-27,CUST-146,Corporate,Asia Pacific,Office Supplies,Binders,1572.37,11,0.15,81.2,72.97,2.0,3.9,2023,2023-10,2023Q4,5.16,Profitable
+TXN-10668,2023-02-20,CUST-222,Home Office,North America,Technology,Accessories,4491.96,5,0.0,1086.51,201.93,4.0,3.9,2023,2023-02,2023Q1,24.19,Profitable
+TXN-10669,2024-04-19,CUST-161,Corporate,North America,Furniture,Desks,1040.54,6,0.0,145.22,64.55,3.0,5.0,2024,2024-04,2024Q2,13.96,Profitable
+TXN-10670,2023-05-21,CUST-155,Corporate,North America,Office Supplies,Appliances,486.12,7,0.1,68.14,39.62,9.0,4.0,2023,2023-05,2023Q2,14.02,Profitable
+TXN-10671,2023-09-02,CUST-152,Consumer,Europe,Technology,Smartphones,1001.41,4,0.0,217.63,62.52,4.0,3.6,2023,2023-09,2023Q3,21.73,Profitable
+TXN-10672,2023-12-19,CUST-146,Consumer,Europe,Technology,Monitors,5643.7,5,0.0,1649.88,233.48,5.0,3.9,2023,2023-12,2023Q4,29.23,Profitable
+TXN-10673,2024-04-21,CUST-225,Consumer,Middle East,Office Supplies,Storage,37.98,1,0.0,5.02,12.13,3.0,4.5,2024,2024-04,2024Q2,13.22,Profitable
+TXN-10674,2023-05-05,CUST-180,Consumer,Asia Pacific,Office Supplies,Paper,275.82,12,0.0,63.15,35.15,4.0,4.5,2023,2023-05,2023Q2,22.9,Profitable
+TXN-10675,2023-11-21,CUST-175,Consumer,North America,Furniture,Desks,333.54,1,0.05,66.42,37.71,2.0,3.9,2023,2023-11,2023Q4,19.91,Profitable
+TXN-10676,2024-07-08,CUST-136,Corporate,North America,Technology,Monitors,2307.33,2,0.2,-0.84,109.01,7.0,4.1,2024,2024-07,2024Q3,-0.04,Loss-Making
+TXN-10677,2023-08-20,CUST-106,Consumer,Latin America,Office Supplies,Binders,948.48,12,0.3,-138.28,44.26,5.0,3.9,2023,2023-08,2023Q3,-14.58,Loss-Making
+TXN-10678,2023-01-27,CUST-192,Corporate,Europe,Office Supplies,Storage,1765.57,11,0.0,464.96,77.21,1.0,4.0,2023,2023-01,2023Q1,26.33,Profitable
+TXN-10679,2023-09-12,CUST-179,Consumer,North America,Technology,Smartphones,5270.58,5,0.05,1788.76,221.7,2.0,3.9,2023,2023-09,2023Q3,33.94,Profitable
+TXN-10680,2023-05-11,CUST-172,Consumer,North America,Office Supplies,Binders,1432.26,9,0.15,25.76,73.05,3.0,3.7,2023,2023-05,2023Q2,1.8,Profitable
+TXN-10681,2024-09-05,CUST-103,Corporate,Asia Pacific,Technology,Accessories,706.13,1,0.05,213.66,49.71,5.0,3.9,2024,2024-09,2024Q3,30.26,Profitable
+TXN-10682,2024-02-03,CUST-222,Consumer,Asia Pacific,Office Supplies,Binders,346.68,5,0.3,-30.35,20.99,7.0,3.9,2024,2024-02,2024Q1,-8.75,Loss-Making
+TXN-10683,2024-07-17,CUST-159,Corporate,North America,Office Supplies,Binders,516.19,6,0.1,9.78,41.83,3.0,3.9,2024,2024-07,2024Q3,1.89,Profitable
+TXN-10684,2024-10-16,CUST-238,Corporate,Latin America,Furniture,Chairs,364.25,1,0.05,69.19,28.55,3.0,3.9,2024,2024-10,2024Q4,19.0,Profitable
+TXN-10685,2024-07-25,CUST-239,Corporate,Asia Pacific,Office Supplies,Appliances,222.67,2,0.05,46.27,21.8,4.0,3.9,2024,2024-07,2024Q3,20.78,Profitable
+TXN-10686,2024-04-11,CUST-233,Consumer,Latin America,Office Supplies,Paper,643.25,6,0.0,161.59,43.81,5.0,2.8,2024,2024-04,2024Q2,25.12,Profitable
+TXN-10687,2023-11-07,CUST-165,Consumer,North America,Furniture,Bookcases,1796.66,4,0.05,359.62,85.2,3.0,3.1,2023,2023-11,2023Q4,20.02,Profitable
+TXN-10688,2024-07-04,CUST-133,Corporate,North America,Office Supplies,Paper,169.92,10,0.0,46.29,19.32,2.0,2.4,2024,2024-07,2024Q3,27.24,Profitable
+TXN-10689,2023-08-21,CUST-109,Corporate,Asia Pacific,Furniture,Tables,1026.9,3,0.15,-55.63,58.83,6.0,5.0,2023,2023-08,2023Q3,-5.42,Loss-Making
+TXN-10690,2024-07-13,CUST-216,Corporate,Latin America,Technology,Monitors,4380.4,5,0.2,186.41,196.69,7.0,4.5,2024,2024-07,2024Q3,4.26,Profitable
+TXN-10691,2023-10-13,CUST-111,Corporate,Asia Pacific,Technology,Smartphones,2241.55,5,0.0,632.87,114.21,7.0,3.6,2023,2023-10,2023Q4,28.23,Profitable
+TXN-10692,2023-05-10,CUST-220,Consumer,Europe,Technology,Accessories,1179.39,2,0.1,82.01,52.79,7.0,4.2,2023,2023-05,2023Q2,6.95,Profitable
+TXN-10693,2023-11-21,CUST-166,Home Office,Asia Pacific,Office Supplies,Appliances,790.8,14,0.15,-16.18,44.33,3.0,3.6,2023,2023-11,2023Q4,-2.05,Loss-Making
+TXN-10694,2024-07-12,CUST-120,Home Office,North America,Technology,Accessories,994.31,1,0.0,355.93,49.99,6.0,3.9,2024,2024-07,2024Q3,35.8,Profitable
+TXN-10695,2024-04-23,CUST-158,Corporate,Europe,Office Supplies,Storage,354.81,5,0.0,65.88,22.05,7.0,3.4,2024,2024-04,2024Q2,18.57,Profitable
+TXN-10696,2024-06-24,CUST-118,Consumer,North America,Technology,Accessories,484.32,2,0.2,38.9,25.53,5.0,3.4,2024,2024-06,2024Q2,8.03,Profitable
+TXN-10697,2023-06-29,CUST-119,Consumer,North America,Furniture,Chairs,810.36,5,0.15,-5.46,57.25,1.0,4.7,2023,2023-06,2023Q2,-0.67,Loss-Making
+TXN-10698,2023-01-14,CUST-232,Corporate,North America,Furniture,Bookcases,867.05,3,0.0,176.9,52.09,3.0,3.8,2023,2023-01,2023Q1,20.4,Profitable
+TXN-10699,2024-02-24,CUST-106,Corporate,North America,Technology,Smartphones,933.13,2,0.05,237.25,59.16,1.0,3.7,2024,2024-02,2024Q1,25.43,Profitable
+TXN-10700,2024-11-26,CUST-126,Consumer,Asia Pacific,Furniture,Tables,1707.98,5,0.15,10.76,88.99,2.0,3.4,2024,2024-11,2024Q4,0.63,Profitable
+TXN-10701,2023-12-22,CUST-224,Home Office,North America,Office Supplies,Binders,1392.76,14,0.05,189.44,74.51,4.0,3.2,2023,2023-12,2023Q4,13.6,Profitable
+TXN-10702,2023-04-29,CUST-118,Corporate,North America,Furniture,Bookcases,3029.36,6,0.1,173.95,126.43,3.0,5.0,2023,2023-04,2023Q2,5.74,Profitable
+TXN-10703,2023-01-03,CUST-127,Corporate,Europe,Office Supplies,Storage,104.01,2,0.0,21.44,55.73,3.0,3.9,2023,2023-01,2023Q1,20.61,Profitable
+TXN-10704,2023-12-28,CUST-188,Consumer,North America,Office Supplies,Paper,97.2,6,0.1,3.02,15.11,4.0,3.9,2023,2023-12,2023Q4,3.11,Profitable
+TXN-10705,2024-02-22,CUST-194,Home Office,North America,Furniture,Bookcases,1484.89,6,0.2,-238.59,67.56,5.0,4.2,2024,2024-02,2024Q1,-16.07,Loss-Making
+TXN-10706,2023-03-19,CUST-129,Corporate,North America,Technology,Smartphones,1837.81,2,0.0,312.56,95.13,7.0,4.2,2023,2023-03,2023Q1,17.01,Profitable
+TXN-10707,2024-08-23,CUST-194,Home Office,Asia Pacific,Furniture,Bookcases,2723.37,7,0.1,107.96,116.1,6.0,4.9,2024,2024-08,2024Q3,3.96,Profitable
+TXN-10708,2024-07-28,CUST-137,Corporate,Asia Pacific,Technology,Laptops,870.92,1,0.05,219.34,49.08,7.0,3.5,2024,2024-07,2024Q3,25.18,Profitable
+TXN-10709,2023-01-22,CUST-186,Consumer,Latin America,Office Supplies,Binders,1778.69,10,0.1,248.84,55.73,3.0,2.7,2023,2023-01,2023Q1,13.99,Profitable
+TXN-10710,2024-08-02,CUST-185,Home Office,Asia Pacific,Office Supplies,Appliances,513.54,11,0.05,101.93,25.77,8.0,4.1,2024,2024-08,2024Q3,19.85,Profitable
+TXN-10711,2023-05-17,CUST-249,Consumer,North America,Furniture,Chairs,1424.34,5,0.05,33.57,76.38,6.0,2.8,2023,2023-05,2023Q2,2.36,Profitable
+TXN-10712,2023-07-20,CUST-219,Corporate,Europe,Technology,Monitors,2661.13,3,0.2,263.44,127.8,1.0,3.9,2023,2023-07,2023Q3,9.9,Profitable
+TXN-10713,2024-11-21,CUST-163,Consumer,Europe,Technology,Monitors,5746.77,5,0.3,-444.5,249.37,6.0,5.0,2024,2024-11,2024Q4,-7.73,Loss-Making
+TXN-10714,2023-01-17,CUST-119,Consumer,North America,Office Supplies,Appliances,679.93,9,0.1,34.6,50.49,5.0,3.7,2023,2023-01,2023Q1,5.09,Profitable
+TXN-10715,2024-06-01,CUST-196,Corporate,North America,Furniture,Bookcases,3732.43,7,0.05,707.56,161.66,5.0,3.2,2024,2024-06,2024Q2,18.96,Profitable
+TXN-10716,2024-06-14,CUST-108,Consumer,Europe,Furniture,Desks,2599.91,5,0.1,49.68,128.69,4.0,3.2,2024,2024-06,2024Q2,1.91,Profitable
+TXN-10717,2023-10-01,CUST-108,Consumer,Europe,Furniture,Tables,1191.37,2,0.0,245.46,66.88,4.0,4.4,2023,2023-10,2023Q4,20.6,Profitable
+TXN-10718,2023-02-22,CUST-179,Consumer,Europe,Technology,Laptops,3380.65,3,0.0,661.72,157.96,4.0,5.0,2023,2023-02,2023Q1,19.57,Profitable
+TXN-10719,2024-01-06,CUST-163,Home Office,Asia Pacific,Furniture,Bookcases,455.76,1,0.1,45.34,38.19,6.0,5.0,2024,2024-01,2024Q1,9.95,Profitable
+TXN-10720,2024-01-12,CUST-217,Home Office,North America,Furniture,Tables,490.26,5,0.05,48.59,38.65,7.0,3.8,2024,2024-01,2024Q1,9.91,Profitable
+TXN-10721,2024-11-30,CUST-156,Consumer,Middle East,Technology,Monitors,2096.49,3,0.0,532.0,107.47,2.0,3.9,2024,2024-11,2024Q4,25.38,Profitable
+TXN-10722,2024-09-24,CUST-208,Consumer,Asia Pacific,Office Supplies,Binders,91.07,1,0.1,15.31,19.89,8.0,2.9,2024,2024-09,2024Q3,16.81,Profitable
+TXN-10723,2024-07-20,CUST-207,Consumer,Europe,Furniture,Bookcases,545.43,1,0.2,-15.59,40.6,8.0,5.0,2024,2024-07,2024Q3,-2.86,Loss-Making
+TXN-10724,2024-03-05,CUST-151,Consumer,Europe,Office Supplies,Binders,887.62,13,0.05,157.8,59.28,9.0,4.2,2024,2024-03,2024Q1,17.78,Profitable
+TXN-10725,2024-01-05,CUST-120,Corporate,Europe,Technology,Laptops,432.24,2,0.05,90.68,24.99,11.0,2.6,2024,2024-01,2024Q1,20.98,Profitable
+TXN-10726,2024-09-28,CUST-146,Corporate,Asia Pacific,Furniture,Chairs,817.67,6,0.15,-0.62,45.08,4.0,4.1,2024,2024-09,2024Q3,-0.08,Loss-Making
+TXN-10727,2023-03-06,CUST-208,Consumer,North America,Office Supplies,Appliances,142.16,1,0.0,26.86,26.65,3.0,3.9,2023,2023-03,2023Q1,18.89,Profitable
+TXN-10728,2023-07-12,CUST-172,Consumer,North America,Furniture,Desks,956.79,3,0.0,172.94,49.49,10.0,2.6,2023,2023-07,2023Q3,18.08,Profitable
+TXN-10729,2024-06-05,CUST-127,Consumer,North America,Office Supplies,Paper,520.16,3,0.05,108.92,55.73,4.0,4.0,2024,2024-06,2024Q2,20.94,Profitable
+TXN-10730,2024-01-04,CUST-209,Corporate,Asia Pacific,Office Supplies,Appliances,548.62,10,0.2,18.38,28.23,4.0,3.9,2024,2024-01,2024Q1,3.35,Profitable
+TXN-10731,2024-09-15,CUST-123,Consumer,North America,Office Supplies,Appliances,91.05,3,0.05,18.49,17.67,3.0,5.0,2024,2024-09,2024Q3,20.31,Profitable
+TXN-10732,2023-09-13,CUST-239,Consumer,North America,Technology,Monitors,3372.99,3,0.1,581.35,147.26,8.0,3.9,2023,2023-09,2023Q3,17.24,Profitable
+TXN-10733,2023-01-13,CUST-185,Corporate,Asia Pacific,Furniture,Desks,1564.74,5,0.05,138.8,68.44,3.0,3.1,2023,2023-01,2023Q1,8.87,Profitable
+TXN-10734,2024-09-27,CUST-129,Consumer,North America,Technology,Laptops,1702.8,4,0.05,434.54,83.25,7.0,4.7,2024,2024-09,2024Q3,25.52,Profitable
+TXN-10735,2023-05-08,CUST-110,Corporate,Middle East,Technology,Smartphones,2376.27,5,0.15,79.01,119.98,6.0,3.9,2023,2023-05,2023Q2,3.32,Profitable
+TXN-10736,2023-12-23,CUST-161,Consumer,Latin America,Office Supplies,Paper,924.28,8,0.05,193.1,46.4,10.0,4.0,2023,2023-12,2023Q4,20.89,Profitable
+TXN-10737,2024-04-10,CUST-120,Consumer,Asia Pacific,Furniture,Desks,1986.95,4,0.0,354.02,55.73,1.0,5.0,2024,2024-04,2024Q2,17.82,Profitable
+TXN-10738,2023-04-06,CUST-227,Consumer,Asia Pacific,Technology,Accessories,2160.68,5,0.0,608.76,105.59,6.0,2.4,2023,2023-04,2023Q2,28.17,Profitable
+TXN-10739,2024-11-23,CUST-162,Consumer,Asia Pacific,Office Supplies,Paper,233.35,2,0.3,-41.88,55.73,4.0,3.7,2024,2024-11,2024Q4,-17.95,Loss-Making
+TXN-10740,2024-02-26,CUST-210,Consumer,Latin America,Furniture,Tables,1404.88,5,0.1,109.48,64.68,5.0,4.2,2024,2024-02,2024Q1,7.79,Profitable
+TXN-10741,2024-03-02,CUST-231,Corporate,Latin America,Furniture,Bookcases,330.94,3,0.1,14.0,26.16,6.0,4.7,2024,2024-03,2024Q1,4.23,Profitable
+TXN-10742,2024-09-07,CUST-226,Home Office,North America,Office Supplies,Storage,1834.26,12,0.0,215.22,93.07,4.0,3.9,2024,2024-09,2024Q3,11.73,Profitable
+TXN-10743,2023-01-25,CUST-137,Corporate,North America,Technology,Smartphones,3539.49,5,0.15,603.01,150.42,5.0,3.8,2023,2023-01,2023Q1,17.04,Profitable
+TXN-10744,2023-02-12,CUST-209,Home Office,North America,Technology,Accessories,465.69,1,0.05,70.22,24.57,5.0,4.0,2023,2023-02,2023Q1,15.08,Profitable
+TXN-10745,2024-05-07,CUST-237,Consumer,North America,Furniture,Bookcases,607.24,3,0.1,65.78,40.08,3.0,4.1,2024,2024-05,2024Q2,10.83,Profitable
+TXN-10746,2024-03-01,CUST-102,Consumer,Europe,Technology,Smartphones,163.22,1,0.05,27.05,15.51,2.0,4.1,2024,2024-03,2024Q1,16.57,Profitable
+TXN-10747,2023-01-20,CUST-212,Consumer,North America,Office Supplies,Storage,1591.8,14,0.05,318.94,79.65,5.0,2.6,2023,2023-01,2023Q1,20.04,Profitable
+TXN-10748,2024-02-18,CUST-124,Corporate,North America,Office Supplies,Paper,124.1,5,0.15,14.29,13.74,2.0,4.8,2024,2024-02,2024Q1,11.51,Profitable
+TXN-10749,2024-01-03,CUST-185,Corporate,North America,Technology,Monitors,1258.25,2,0.05,203.57,66.58,4.0,4.1,2024,2024-01,2024Q1,16.18,Profitable
+TXN-10750,2023-08-02,CUST-249,Consumer,Europe,Technology,Smartphones,2746.02,5,0.0,797.12,134.64,5.0,3.5,2023,2023-08,2023Q3,29.03,Profitable
+TXN-10751,2024-07-01,CUST-231,Consumer,Latin America,Office Supplies,Binders,670.3,5,0.05,89.12,45.61,1.0,4.0,2024,2024-07,2024Q3,13.3,Profitable
+TXN-10752,2023-08-18,CUST-206,Home Office,Middle East,Office Supplies,Storage,766.5,10,0.0,179.96,41.48,7.0,4.1,2023,2023-08,2023Q3,23.48,Profitable
+TXN-10753,2023-06-12,CUST-186,Consumer,North America,Furniture,Chairs,1882.5,7,0.0,260.48,96.94,6.0,5.0,2023,2023-06,2023Q2,13.84,Profitable
+TXN-10754,2024-01-21,CUST-206,Home Office,North America,Furniture,Desks,3445.67,6,0.2,68.69,150.39,3.0,3.9,2024,2024-01,2024Q1,1.99,Profitable
+TXN-10755,2024-03-09,CUST-164,Consumer,North America,Furniture,Chairs,307.61,2,0.1,0.35,26.69,5.0,4.0,2024,2024-03,2024Q1,0.11,Profitable
+TXN-10756,2024-03-21,CUST-215,Consumer,Asia Pacific,Office Supplies,Binders,619.61,10,0.05,154.43,47.6,4.0,4.3,2024,2024-03,2024Q1,24.92,Profitable
+TXN-10757,2023-02-04,CUST-174,Consumer,Europe,Furniture,Bookcases,1179.94,3,0.0,172.32,67.93,3.0,3.0,2023,2023-02,2023Q1,14.6,Profitable
+TXN-10758,2024-04-18,CUST-205,Home Office,North America,Office Supplies,Binders,1904.07,14,0.2,-209.15,86.13,2.0,4.7,2024,2024-04,2024Q2,-10.98,Loss-Making
+TXN-10759,2024-09-09,CUST-232,Corporate,Latin America,Office Supplies,Storage,644.83,5,0.1,102.62,40.58,4.0,4.5,2024,2024-09,2024Q3,15.91,Profitable
+TXN-10760,2023-02-24,CUST-101,Consumer,Asia Pacific,Technology,Smartphones,903.83,1,0.0,235.64,44.29,5.0,4.3,2023,2023-02,2023Q1,26.07,Profitable
+TXN-10761,2023-06-20,CUST-117,Consumer,North America,Furniture,Tables,1324.62,5,0.05,184.02,65.92,3.0,3.5,2023,2023-06,2023Q2,13.89,Profitable
+TXN-10762,2024-01-13,CUST-248,Consumer,North America,Furniture,Chairs,1752.0,5,0.0,192.79,84.88,7.0,3.4,2024,2024-01,2024Q1,11.0,Profitable
+TXN-10763,2024-07-16,CUST-151,Consumer,Asia Pacific,Furniture,Tables,2031.36,7,0.0,405.9,55.73,5.0,3.9,2024,2024-07,2024Q3,19.98,Profitable
+TXN-10764,2024-03-06,CUST-214,Consumer,Asia Pacific,Furniture,Bookcases,2985.25,6,0.0,337.81,144.3,2.0,4.8,2024,2024-03,2024Q1,11.32,Profitable
+TXN-10765,2024-07-10,CUST-186,Consumer,Latin America,Office Supplies,Paper,174.47,2,0.15,11.99,13.85,2.0,3.2,2024,2024-07,2024Q3,6.87,Profitable
+TXN-10766,2024-01-10,CUST-219,Home Office,Middle East,Technology,Laptops,1806.79,4,0.0,508.53,81.77,10.0,4.1,2024,2024-01,2024Q1,28.15,Profitable
+TXN-10767,2023-10-22,CUST-165,Consumer,Europe,Office Supplies,Binders,128.86,6,0.0,27.56,21.73,3.0,4.9,2023,2023-10,2023Q4,21.39,Profitable
+TXN-10768,2024-03-29,CUST-182,Consumer,North America,Furniture,Tables,612.82,4,0.0,53.12,39.66,5.0,2.4,2024,2024-03,2024Q1,8.67,Profitable
+TXN-10769,2023-12-03,CUST-231,Consumer,Latin America,Furniture,Desks,1922.55,6,0.05,376.04,88.28,3.0,3.5,2023,2023-12,2023Q4,19.56,Profitable
+TXN-10770,2024-11-21,CUST-139,Corporate,North America,Furniture,Bookcases,2429.91,5,0.05,370.39,115.63,5.0,4.5,2024,2024-11,2024Q4,15.24,Profitable
+TXN-10771,2024-04-08,CUST-145,Home Office,Latin America,Furniture,Desks,177.78,1,0.1,0.79,21.69,4.0,4.1,2024,2024-04,2024Q2,0.44,Profitable
+TXN-10772,2023-10-27,CUST-113,Consumer,Europe,Office Supplies,Appliances,378.15,10,0.0,70.9,31.22,2.0,4.2,2023,2023-10,2023Q4,18.75,Profitable
+TXN-10773,2023-03-16,CUST-102,Home Office,North America,Office Supplies,Binders,803.33,7,0.05,72.8,52.5,8.0,2.7,2023,2023-03,2023Q1,9.06,Profitable
+TXN-10774,2023-08-05,CUST-179,Corporate,North America,Furniture,Bookcases,691.18,7,0.15,-79.7,45.6,5.0,3.3,2023,2023-08,2023Q3,-11.53,Loss-Making
+TXN-10775,2024-03-26,CUST-201,Consumer,North America,Office Supplies,Appliances,603.03,5,0.2,5.34,44.34,2.0,3.9,2024,2024-03,2024Q1,0.89,Profitable
+TXN-10776,2024-09-20,CUST-219,Consumer,Europe,Furniture,Bookcases,392.55,4,0.1,46.68,28.01,8.0,3.1,2024,2024-09,2024Q3,11.89,Profitable
+TXN-10777,2023-04-19,CUST-220,Corporate,Asia Pacific,Technology,Accessories,184.7,1,0.0,52.8,12.69,1.0,4.2,2023,2023-04,2023Q2,28.59,Profitable
+TXN-10778,2023-06-15,CUST-159,Home Office,Asia Pacific,Furniture,Tables,203.2,1,0.0,18.99,15.74,6.0,5.0,2023,2023-06,2023Q2,9.35,Profitable
+TXN-10779,2023-07-21,CUST-234,Corporate,Middle East,Furniture,Tables,847.84,2,0.0,186.4,48.12,5.0,2.7,2023,2023-07,2023Q3,21.99,Profitable
+TXN-10780,2024-08-30,CUST-192,Consumer,Asia Pacific,Technology,Accessories,3536.96,3,0.05,548.56,157.21,5.0,4.6,2024,2024-08,2024Q3,15.51,Profitable
+TXN-10781,2023-02-25,CUST-178,Home Office,North America,Office Supplies,Storage,302.3,13,0.2,6.36,33.31,3.0,4.7,2023,2023-02,2023Q1,2.1,Profitable
+TXN-10782,2023-03-17,CUST-159,Consumer,Latin America,Technology,Accessories,628.5,4,0.1,68.54,49.6,5.0,3.4,2023,2023-03,2023Q1,10.91,Profitable
+TXN-10783,2023-02-16,CUST-178,Consumer,North America,Furniture,Chairs,801.68,5,0.15,30.17,53.19,5.0,2.9,2023,2023-02,2023Q1,3.76,Profitable
+TXN-10784,2023-11-29,CUST-240,Consumer,North America,Furniture,Bookcases,2288.91,6,0.1,100.73,98.33,4.0,3.5,2023,2023-11,2023Q4,4.4,Profitable
+TXN-10785,2023-12-10,CUST-203,Corporate,Europe,Office Supplies,Appliances,1726.81,13,0.2,-79.67,79.99,6.0,3.5,2023,2023-12,2023Q4,-4.61,Loss-Making
+TXN-10786,2024-02-15,CUST-127,Corporate,Asia Pacific,Office Supplies,Storage,1526.04,12,0.15,78.92,80.9,3.0,2.2,2024,2024-02,2024Q1,5.17,Profitable
+TXN-10787,2024-08-10,CUST-221,Home Office,Europe,Office Supplies,Paper,1666.5,14,0.0,420.12,55.73,4.0,3.2,2024,2024-08,2024Q3,25.21,Profitable
+TXN-10788,2023-03-19,CUST-121,Home Office,Europe,Office Supplies,Appliances,304.21,5,0.0,100.29,27.61,2.0,4.5,2023,2023-03,2023Q1,32.97,Profitable
+TXN-10789,2024-06-11,CUST-197,Home Office,Latin America,Office Supplies,Appliances,760.78,7,0.0,164.77,48.97,3.0,4.3,2024,2024-06,2024Q2,21.66,Profitable
+TXN-10790,2023-12-03,CUST-239,Consumer,North America,Furniture,Tables,637.52,5,0.0,132.01,55.73,10.0,2.8,2023,2023-12,2023Q4,20.71,Profitable
+TXN-10791,2023-04-04,CUST-146,Consumer,Asia Pacific,Furniture,Bookcases,2328.7,5,0.15,78.03,115.3,6.0,4.2,2023,2023-04,2023Q2,3.35,Profitable
+TXN-10792,2023-11-13,CUST-168,Consumer,Europe,Office Supplies,Binders,124.86,5,0.05,14.37,19.4,1.0,3.0,2023,2023-11,2023Q4,11.51,Profitable
+TXN-10793,2024-04-15,CUST-118,Consumer,Asia Pacific,Technology,Accessories,3452.48,3,0.0,930.86,149.6,7.0,4.7,2024,2024-04,2024Q2,26.96,Profitable
+TXN-10794,2023-01-14,CUST-149,Consumer,North America,Furniture,Tables,1265.57,5,0.2,-83.56,70.65,4.0,4.3,2023,2023-01,2023Q1,-6.6,Loss-Making
+TXN-10795,2024-09-05,CUST-180,Consumer,North America,Office Supplies,Paper,1082.32,8,0.05,178.17,56.63,4.0,2.6,2024,2024-09,2024Q3,16.46,Profitable
+TXN-10796,2023-04-20,CUST-193,Corporate,Asia Pacific,Office Supplies,Appliances,32.71,2,0.0,9.95,20.36,6.0,2.7,2023,2023-04,2023Q2,30.42,Profitable
+TXN-10797,2024-02-10,CUST-163,Corporate,Middle East,Office Supplies,Binders,162.45,1,0.15,6.97,31.36,7.0,3.3,2024,2024-02,2024Q1,4.29,Profitable
+TXN-10798,2023-10-29,CUST-224,Consumer,Asia Pacific,Office Supplies,Appliances,483.01,3,0.2,45.21,32.52,1.0,5.0,2023,2023-10,2023Q4,9.36,Profitable
+TXN-10799,2024-09-12,CUST-225,Corporate,Europe,Technology,Laptops,4570.76,5,0.1,634.28,192.7,8.0,3.9,2024,2024-09,2024Q3,13.88,Profitable
+TXN-10800,2024-05-17,CUST-246,Home Office,North America,Technology,Monitors,4728.37,4,0.1,887.23,205.7,5.0,3.7,2024,2024-05,2024Q2,18.76,Profitable
+TXN-10334,2023-08-08,CUST-164,Home Office,Europe,Technology,Accessories,1599.19,3,0.2,151.08,88.9,7.0,3.9,2023,2023-08,2023Q3,9.45,Profitable
+TXN-10004,2024-07-18,CUST-229,Corporate,Europe,Technology,Laptops,3074.56,3,0.2,268.63,133.16,2.0,4.8,2024,2024-07,2024Q3,8.74,Profitable
+TXN-10176,2024-03-01,CUST-118,Home Office,North America,Office Supplies,Binders,1287.19,12,0.15,34.78,55.73,5.0,5.0,2024,2024-03,2024Q1,2.7,Profitable
+TXN-10179,2023-10-31,CUST-119,Consumer,Europe,Office Supplies,Storage,660.35,4,0.15,-10.58,38.23,4.0,3.7,2023,2023-10,2023Q4,-1.6,Loss-Making
+TXN-10088,2023-01-03,CUST-112,Consumer,Europe,Furniture,Desks,1581.8,3,0.2,-95.15,73.58,6.0,4.6,2023,2023-01,2023Q1,-6.02,Loss-Making
+TXN-10740,2024-02-26,CUST-210,Consumer,Latin America,Furniture,Tables,1404.88,5,0.1,109.48,64.68,8.0,4.2,2024,2024-02,2024Q1,7.79,Profitable
+TXN-10413,2024-02-29,CUST-127,Consumer,North America,Technology,Smartphones,1075.64,2,0.0,397.79,48.36,6.0,3.9,2024,2024-02,2024Q1,36.98,Profitable
+TXN-10011,2023-07-09,CUST-228,Consumer,Europe,Office Supplies,Storage,391.73,6,0.05,34.95,23.07,5.0,4.3,2023,2023-07,2023Q3,8.92,Profitable
+TXN-10178,2024-09-23,CUST-226,Corporate,Europe,Office Supplies,Appliances,62.16,3,0.0,9.72,23.27,8.0,4.3,2024,2024-09,2024Q3,15.64,Profitable
+TXN-10445,2023-09-21,CUST-157,Corporate,Asia Pacific,Furniture,Chairs,255.01,2,0.05,8.17,18.99,5.0,4.3,2023,2023-09,2023Q3,3.2,Profitable
